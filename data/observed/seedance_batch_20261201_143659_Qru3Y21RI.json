@@ -1,0 +1,47 @@
+{
+  "displayed": {
+    "comments": 173,
+    "reposts": 2070,
+    "likes": 2154
+  },
+  "source": "https://weibo.com/1318291270/Qru3Y21RI",
+  "root_id": "Qru3Y21RI",
+  "progress_note": "从评论页重试后加载的可见一级评论，均在首六小时外。带实质正文的表情按页面标签保留。",
+  "nodes": [
+    {
+      "id": "bc346c625ebc2d0aec8d9725b6e925120da3e7a40cf11f964fd6f65d7f658bde",
+      "published_at": "2026-02-13T08:03:00+08:00",
+      "author_hash": "4168d5172afda349ce877bc612e2110fec8f808fc0f50fe5acf95a60b7b33f0e",
+      "displayed_replies": null,
+      "parent_id": null,
+      "type": "comment",
+      "text": "一个人干那么多活，所以ai在哪[允悲]",
+      "likes": null,
+      "thread_id": null
+    },
+    {
+      "id": "2954c4fdb935f4085edfdebdc6305f11de894edda2116e8c9fea8a5447085257",
+      "published_at": "2026-02-13T07:53:00+08:00",
+      "author_hash": "b81bd91e7c9d299f31efe68a6a46f663ca0d9963ba89013f7ae4793fdcc4af12",
+      "displayed_replies": null,
+      "parent_id": null,
+      "type": "comment",
+      "text": "程序员行业也是如此",
+      "likes": null,
+      "thread_id": null
+    },
+    {
+      "id": "f61f7e3a5b8033d8d88623d4890b2b096806ed1f755f9dc0051289693425ba21",
+      "published_at": "2026-02-13T07:16:00+08:00",
+      "author_hash": "3dd06dadf259bf29b322f6de9653e6a1dfe1e7a335c8d5e218feab81eadc8fd5",
+      "displayed_replies": null,
+      "parent_id": null,
+      "type": "comment",
+      "text": "看似把一种门槛铲平了，还会产生新的门槛。",
+      "likes": null,
+      "thread_id": null
+    }
+  ],
+  "root_published_at": "2026-02-12T14:24:00+08:00",
+  "observed_at": "2026-12-01T14:36:59.4311949+08:00"
+}

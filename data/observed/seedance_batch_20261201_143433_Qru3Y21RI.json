@@ -1,0 +1,25 @@
+{
+  "root_published_at": "2026-02-12T14:24:00+08:00",
+  "observed_at": "2026-12-01T14:34:33.7913994+08:00",
+  "displayed": {
+    "comments": 173,
+    "reposts": 2070,
+    "likes": 2154
+  },
+  "nodes": [
+    {
+      "parent_id": null,
+      "displayed_replies": null,
+      "author_hash": "e989dc2e665b1ba489306a34366446d938278367754414a28c6a1bc681431e13",
+      "likes": null,
+      "thread_id": null,
+      "published_at": "2026-02-15T10:02:00+08:00",
+      "type": "comment",
+      "id": "b65c3e475347f3bf1fd1ca34f08f73bb6919ec7e664ed2478e2b0cc6059b2c5b",
+      "text": "但其实现在剧本也能ai写了吧，至少可以让它来增加场景描述张力补充细节？自产自销自循环了。"
+    }
+  ],
+  "root_id": "Qru3Y21RI",
+  "source": "https://weibo.com/1318291270/Qru3Y21RI",
+  "progress_note": "评论列表补录窗外一级评论，列表底部出现加载失败。首六小时无新增。"
+}

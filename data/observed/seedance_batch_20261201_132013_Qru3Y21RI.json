@@ -1,0 +1,50 @@
+{
+  "source": "https://weibo.com/1318291270/Qru3Y21RI",
+  "progress_note": "按要求跳过报错分页，补录同根帖可见热门转发。均在首六小时之外。2月15日07:30的候选含引用链，本批暂缓核验。首六小时仍待补查。",
+  "root_published_at": "2026-02-12T14:24:00+08:00",
+  "observed_at": "2026-12-01T13:20:13.0415551+08:00",
+  "nodes": [
+    {
+      "author_hash": "66f452a1daba2b32c9d735004e2e1b4378f2b6459705a9085fe7e2ed82af3219",
+      "likes": 13,
+      "thread_id": null,
+      "parent_id": null,
+      "text": "“这其实对那些有审美、有故事但没钱组建团队的穷天才来说，是历史上最好的机会。但对那些习惯了靠重工业流程垒墙的大公司来说，这是一场大火。”",
+      "id": "29e8ac84f3f4c63741eadafde9052d8e2aecbf3a1c086863b5d76d8e3c2252f1",
+      "type": "repost",
+      "published_at": "2026-02-13T11:14:00+08:00",
+      "displayed_reposts": 135,
+      "displayed_replies": null
+    },
+    {
+      "author_hash": "c51574729725906e76be0dc99e1abdb8f5c014c14783ee244cc6a4c4259400e7",
+      "likes": 231,
+      "thread_id": null,
+      "parent_id": null,
+      "text": "不止一个人提到了，“Seedance 2.0 对专业术语的理解精准得可怕” 可能是这块的数据库基本没污染",
+      "id": "a30de625a420412d4d8d0e5034a6e53ee6b16aa9efc26b8e1a52172f9b0ec9a4",
+      "type": "repost",
+      "published_at": "2026-02-14T16:51:00+08:00",
+      "displayed_reposts": 39,
+      "displayed_replies": null
+    },
+    {
+      "author_hash": "5f3ad9bbb594818fcd7dbfc9357b387a23d0598d48a327694248729729597a2b",
+      "likes": 1,
+      "thread_id": null,
+      "parent_id": null,
+      "text": "这位博主的观点基本和我一致",
+      "id": "384684800a2181f8d43cfd1727913f9cebbfafb8a63af275fccbd693100ba272",
+      "type": "repost",
+      "published_at": "2026-02-13T09:54:00+08:00",
+      "displayed_reposts": 17,
+      "displayed_replies": null
+    }
+  ],
+  "root_id": "Qru3Y21RI",
+  "displayed": {
+    "comments": 173,
+    "likes": 2154,
+    "reposts": 2070
+  }
+}

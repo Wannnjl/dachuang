@@ -1,0 +1,25 @@
+{
+  "root_id": "Qru3Y21RI",
+  "progress_note": "应用内根帖转发列表核对10条可见记录。15:30、14:43、10:39为默认转发；16:30、15:47、15:35、15:04、12:59、11:25仅有引用链，排除。可见断点2月20日10:39。",
+  "root_published_at": "2026-02-12T14:24:00+08:00",
+  "nodes": [
+    {
+      "type": "repost",
+      "id": "671bc260ac3d193de6ff88dfb339263b25a278778b6f7d5cff6b4dd5dac38cef",
+      "likes": null,
+      "author_hash": "d01b69f1330e9c502026781b0448933c33c4457372fff73f3630e9c862c5805c",
+      "displayed_replies": null,
+      "parent_id": null,
+      "published_at": "2026-02-20T11:42:00+08:00",
+      "text": "先马后看",
+      "thread_id": null
+    }
+  ],
+  "observed_at": "2026-12-02T17:09:13.9369003+08:00",
+  "source": "https://weibo.com/1318291270/Qru3Y21RI",
+  "displayed": {
+    "comments": 173,
+    "reposts": 2070,
+    "likes": 2154
+  }
+}

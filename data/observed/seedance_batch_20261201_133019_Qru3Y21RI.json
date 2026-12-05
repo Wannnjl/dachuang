@@ -1,0 +1,58 @@
+{
+  "source": "https://weibo.com/1318291270/Qru3Y21RI",
+  "displayed": {
+    "comments": 173,
+    "reposts": 2070,
+    "likes": 2154
+  },
+  "progress_note": "2月13日08:26外贸讨论线程标称4条回复，面板显示3条并提示没有更多内容。回复对象匿名化，直接父节点留空。",
+  "observed_at": "2026-12-01T13:30:19.6724417+08:00",
+  "root_published_at": "2026-02-12T14:24:00+08:00",
+  "root_id": "Qru3Y21RI",
+  "nodes": [
+    {
+      "displayed_replies": 4,
+      "parent_id": null,
+      "thread_id": null,
+      "type": "comment",
+      "likes": 77,
+      "text": "我做服装外贸的，现在普及的服装以及外贸行业，已经直接铲平外贸沟通门槛，不懂外语会销售都能谈单，Ai能跟老外谈单30轮以上都没有被发现是ai，服装设计，可以一件生成设计图，在设计图一件生成模特穿",
+      "id": "fdd6f48ff80d72d72a0831cce6c22994792625e68fa9b114f8212d1acfffd209",
+      "author_hash": "58d80d3e67f35a1983d202228007be841b3e492f8e0d43a8c1d8c1afe49a4254",
+      "published_at": "2026-02-13T08:26:00+08:00"
+    },
+    {
+      "displayed_replies": null,
+      "parent_id": null,
+      "thread_id": "fdd6f48ff80d72d72a0831cce6c22994792625e68fa9b114f8212d1acfffd209",
+      "type": "reply",
+      "likes": null,
+      "text": "回复 @[匿名用户]:你们是自己生成了一个智能体是吧",
+      "id": "9fddb4223becd9127d90b91a4547f3b4fdc4b6adc1840a08b301a85cfae040e5",
+      "author_hash": "83c5c0c362e2a0004c329dd29bd4eff333832719bca977d8a16465842cff4734",
+      "published_at": "2026-02-15T19:28:00+08:00"
+    },
+    {
+      "displayed_replies": null,
+      "parent_id": null,
+      "thread_id": "fdd6f48ff80d72d72a0831cce6c22994792625e68fa9b114f8212d1acfffd209",
+      "type": "reply",
+      "likes": null,
+      "text": "回复 @[匿名用户]:哪个AI？就普通大模型？",
+      "id": "d878a96292c19636d7a9e61bbe4d8702bc515749dcb8815926917df23de27f60",
+      "author_hash": "89199111ad5fb0252cf9f5991a9e75b59089a17f4c8869cdb7d7679d168e7476",
+      "published_at": "2026-02-14T12:21:00+08:00"
+    },
+    {
+      "displayed_replies": null,
+      "parent_id": null,
+      "thread_id": "fdd6f48ff80d72d72a0831cce6c22994792625e68fa9b114f8212d1acfffd209",
+      "type": "reply",
+      "likes": 40,
+      "text": "Ai回复比业务员语气外语水平都要高，还给情绪价值，还秒回….就差报价收钱这一步了",
+      "id": "1c5c981e82c6c750e26c071b86c4bba2ab5110e30d68e584427743ee85ea076a",
+      "author_hash": "58d80d3e67f35a1983d202228007be841b3e492f8e0d43a8c1d8c1afe49a4254",
+      "published_at": "2026-02-13T14:09:00+08:00"
+    }
+  ]
+}
