@@ -1,0 +1,36 @@
+{
+  "displayed": {
+    "comments": 173,
+    "reposts": 2070,
+    "likes": 2154
+  },
+  "observed_at": "2026-12-01T14:46:30.4432198+08:00",
+  "source": "https://weibo.com/1318291270/Qru3Y21RI",
+  "root_published_at": "2026-02-12T14:24:00+08:00",
+  "progress_note": "回查已加载评论，均在首六小时之外。2月15日23:29及13:20两条纯表情排除。正文去掉界面收起按钮标签。",
+  "root_id": "Qru3Y21RI",
+  "nodes": [
+    {
+      "text": "我来简化这段文字：真正难的不是随机玩ai，最难的是精准的文字表达能力，能详细的描述出自己想要的画面细节，才能出好的AI片子，文科生弯道超车的机会来了。另外再加一个我的观点，大家都在讨论AI做的多逼真的时候，人反而更重要了，那些需要亲自去拍的生活化、能展示本人特质东西，目前的AI做不到，它不能替代维修工，不能当你的现场婚礼摄影师，不能陪你去雪山看星空。AI越发达，人对真实世界就越渴望，如何让自己更真实更具体，就是你的机会。",
+      "thread_id": null,
+      "author_hash": "9cd53951f8ed54d87d0efbfe90bc4914e80c3a120c660c9bcaa4b70365c6a796",
+      "type": "comment",
+      "id": "2f28815ca9055e1cd3555b0509189385dbcb8b16ad2a237cd1a11c8b6b7157e9",
+      "likes": 1,
+      "displayed_replies": null,
+      "parent_id": null,
+      "published_at": "2026-02-13T17:06:00+08:00"
+    },
+    {
+      "text": "可以找我买",
+      "thread_id": null,
+      "author_hash": "97313ee4327901dd825fe8b9668e8f68c1e9b7453a49ed28cfadc2815e7fee22",
+      "type": "comment",
+      "id": "732b1cb6b82e562960e2811384e3efe65cc6a5d0a69c758be9c36d6e9e1a9109",
+      "likes": null,
+      "displayed_replies": null,
+      "parent_id": null,
+      "published_at": "2026-04-21T11:18:00+08:00"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "progress_note": "应用内转发页核验至2月20日01:49。10:38和08:57为默认转发，10:21、09:11、03:25和03:23仅有引用链，排除。",
+  "nodes": [
+    {
+      "thread_id": null,
+      "parent_id": null,
+      "id": "4367313663404d3a8074cd6d827a0d34427df673127806c85ad477f516ff2472",
+      "displayed_replies": null,
+      "author_hash": "0f567c398b5e304819e0344797f4aec318c008ec0fa4a35959cdf25771cd3afc",
+      "likes": null,
+      "type": "repost",
+      "published_at": "2026-02-20T03:21:00+08:00",
+      "text": "好中肯啊"
+    },
+    {
+      "thread_id": null,
+      "parent_id": null,
+      "id": "10180a40c833660dbd77139f3c5362d4116184874d350e285d16ef7e7f83aace",
+      "displayed_replies": null,
+      "author_hash": "79d0ae02662e05e3ebe8bf5ed263c4419a87c6a06a12e899729ff8355784a10a",
+      "likes": 1,
+      "type": "repost",
+      "published_at": "2026-02-20T01:49:00+08:00",
+      "text": "马克"
+    }
+  ],
+  "displayed": {
+    "comments": 173,
+    "reposts": 2070,
+    "likes": 2154
+  },
+  "root_id": "Qru3Y21RI",
+  "source": "https://weibo.com/1318291270/Qru3Y21RI",
+  "observed_at": "2026-12-02T17:26:40.2764400+08:00",
+  "root_published_at": "2026-02-12T14:24:00+08:00"
+}

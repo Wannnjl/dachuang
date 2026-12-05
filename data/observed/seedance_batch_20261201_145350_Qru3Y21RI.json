@@ -1,0 +1,25 @@
+{
+  "nodes": [
+    {
+      "type": "comment",
+      "text": "Seedance2.0太颠覆了文本能力直接成核心了",
+      "id": "e6cabb1eec45595e1f7a93986f46558ef57cd3a69b5a0693dabab28e3f9748a1",
+      "author_hash": "6df777a66c0d7f25496bbebc098108e958f4835bc7282c196f65b50c0d32c9fc",
+      "displayed_replies": null,
+      "thread_id": null,
+      "likes": null,
+      "parent_id": null,
+      "published_at": "2026-02-12T16:38:00+08:00"
+    }
+  ],
+  "root_id": "Qru3Y21RI",
+  "displayed": {
+    "comments": 173,
+    "reposts": 2070,
+    "likes": 2154
+  },
+  "root_published_at": "2026-02-12T14:24:00+08:00",
+  "source": "https://weibo.com/1318291270/Qru3Y21RI",
+  "observed_at": "2026-12-01T14:53:50.4046652+08:00",
+  "progress_note": "按时间回查一级评论，覆盖16:37至16:38候选。按平台显示的记录类型去重。"
+}

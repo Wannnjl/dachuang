@@ -1,0 +1,25 @@
+{
+  "nodes": [
+    {
+      "published_at": "2026-02-21T17:11:00+08:00",
+      "author_hash": "f78d0f9aeea8a802d21bbaa12f4f747577f66bd18d21e9cf000549760945980e",
+      "text": "清晰地提问以及表达",
+      "type": "repost",
+      "parent_id": null,
+      "likes": null,
+      "id": "47c40cab0b5f6d116058b891531e089ccd24ea0489cba184996ff2d9f2816014",
+      "displayed_replies": null,
+      "thread_id": null
+    }
+  ],
+  "root_id": "Qru3Y21RI",
+  "progress_note": "恢复Edge后转发分页加载至2月21日06:31。保留17:11本人附言，引用链不用于确定父节点。13:15、10:39、07:25均为默认转发，排除。",
+  "root_published_at": "2026-02-12T14:24:00+08:00",
+  "source": "https://weibo.com/1318291270/Qru3Y21RI",
+  "observed_at": "2026-12-02T13:05:41.3286471+08:00",
+  "displayed": {
+    "comments": 173,
+    "reposts": 2070,
+    "likes": 2154
+  }
+}

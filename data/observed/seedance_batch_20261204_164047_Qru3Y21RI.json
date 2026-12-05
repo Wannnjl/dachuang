@@ -1,0 +1,80 @@
+{
+  "displayed": {
+    "reposts": 2070,
+    "likes": 2154,
+    "comments": 173
+  },
+  "observed_at": "2026-12-04T16:40:47.0582870+08:00",
+  "root_id": "Qru3Y21RI",
+  "progress_note": "Edge 时间列表由新到旧采集。纯表情排除，含义不明的纯数字暂缓，提及已匿名化。",
+  "root_published_at": "2026-02-12T14:24:00+08:00",
+  "source": "https://weibo.com/1318291270/Qru3Y21RI#comment",
+  "nodes": [
+    {
+      "displayed_replies": null,
+      "parent_id": null,
+      "likes": null,
+      "thread_id": null,
+      "id": "01a6b10fe7416899bb849439f29dedf764646771d37070928b3c2f6f3f4fc589",
+      "type": "comment",
+      "author_hash": "18621e10d80e4a518fe8e6ef365322fa1c5cd05ebbc56e66cfb0dce47eaa4b3b",
+      "published_at": "2026-02-20T17:04:00+08:00",
+      "text": "如何精准描述你的想法，把想法描述出来变得更重要了"
+    },
+    {
+      "displayed_replies": null,
+      "parent_id": null,
+      "likes": null,
+      "thread_id": null,
+      "id": "a20c8ee5e08d2968ae41789d0c64ad8208a0b4e2b1165eb94dcbb9ab93d8b485",
+      "type": "comment",
+      "author_hash": "e1a1b61993afc3a812ed5b8fae099714e99c1d97dbdcc64a41ba1ca2ea98e492",
+      "published_at": "2026-02-19T21:54:00+08:00",
+      "text": "这就跟文字生成类ai面临的问题别无二致，有时候校对修改ai生成的文章中的错漏所需要花费的时间精力比亲自写一篇要多。"
+    },
+    {
+      "displayed_replies": null,
+      "parent_id": null,
+      "likes": null,
+      "thread_id": null,
+      "id": "d9b01964085a6411903a4a340b78dabfff6676f6e7f632a5b08bcb3d6cf97935",
+      "type": "comment",
+      "author_hash": "2eeca602399e949e7264dc706f98596e91dc5315572b39ca473c698565024b35",
+      "published_at": "2026-02-18T01:16:00+08:00",
+      "text": "码AI发展方向"
+    },
+    {
+      "displayed_replies": null,
+      "parent_id": null,
+      "likes": null,
+      "thread_id": null,
+      "id": "45380240f0ca6b0a63e7eb26492ff7fc5aaffb155e089b79861bee6e51da95bc",
+      "type": "comment",
+      "author_hash": "e6e22221e6df40acfc4e9812c6b3050555aa4646614fc569dd8c0d60a6053fb1",
+      "published_at": "2026-02-17T01:21:00+08:00",
+      "text": "#从Deepseek到Seedance中国AI成了#"
+    },
+    {
+      "displayed_replies": null,
+      "parent_id": null,
+      "likes": null,
+      "thread_id": null,
+      "id": "08930510dbb1b5c4c00f8403236eb41c1a3593849c7f6489d72dd05aa754e08b",
+      "type": "comment",
+      "author_hash": "24abe150b173aef3233b01d2fb1add2b8a292d39d7997e90660c8617df4db1c8",
+      "published_at": "2026-02-15T11:47:00+08:00",
+      "text": "哈哈"
+    },
+    {
+      "displayed_replies": null,
+      "parent_id": null,
+      "likes": null,
+      "thread_id": null,
+      "id": "10f49fabbfb4892c98f1c50ed657aef31088ca9bceb7b9a5b91885d943340546",
+      "type": "comment",
+      "author_hash": "e1d8f10571ae70900a3558c3079e76cdf9355cede0eedb0da2e208895d1077d9",
+      "published_at": "2026-02-15T10:44:00+08:00",
+      "text": "好厉害"
+    }
+  ]
+}

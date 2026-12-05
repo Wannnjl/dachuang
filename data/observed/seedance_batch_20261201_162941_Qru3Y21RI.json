@@ -1,0 +1,36 @@
+{
+  "source": "https://weibo.com/1318291270/Qru3Y21RI",
+  "displayed": {
+    "comments": 173,
+    "reposts": 2070,
+    "likes": 2154
+  },
+  "observed_at": "2026-12-01T16:29:41.4409579+08:00",
+  "root_id": "Qru3Y21RI",
+  "progress_note": "核对已加载转发，仅保留本人附言。2月22日18:37和2月21日22:47仅有引用链、本人无附言，排除。分页止于2月21日21:59，加载报错。",
+  "root_published_at": "2026-02-12T14:24:00+08:00",
+  "nodes": [
+    {
+      "type": "repost",
+      "likes": null,
+      "displayed_replies": null,
+      "author_hash": "6483c0229b2772b87dde6a527a9f5288cf07d3f0c6ebb1fe68d907f74de12f8e",
+      "thread_id": null,
+      "id": "410379dc725e92cc2161c31d88dba20d7df7b656db7034f00db13d5465fcb694",
+      "parent_id": null,
+      "published_at": "2026-02-22T11:59:00+08:00",
+      "text": "审美是个人任何事物的上限"
+    },
+    {
+      "type": "repost",
+      "likes": null,
+      "displayed_replies": null,
+      "author_hash": "8bac70198b9c28d9c3683acb22e0aba43de99a54a1bacbbebc45c3eea41379f6",
+      "thread_id": null,
+      "id": "04a7ed74273a577a7a59def3b7ec49182a2fd066cd94de0076748c1ed1047179",
+      "parent_id": null,
+      "published_at": "2026-02-21T21:59:00+08:00",
+      "text": "码"
+    }
+  ]
+}

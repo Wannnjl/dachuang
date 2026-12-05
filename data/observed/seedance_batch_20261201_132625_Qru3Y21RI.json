@@ -1,0 +1,25 @@
+{
+  "observed_at": "2026-12-01T13:26:25.1713420+08:00",
+  "root_published_at": "2026-02-12T14:24:00+08:00",
+  "root_id": "Qru3Y21RI",
+  "source": "https://weibo.com/1318291270/Qru3Y21RI",
+  "displayed": {
+    "comments": 173,
+    "reposts": 2070,
+    "likes": 2154
+  },
+  "progress_note": "复核标称5条回复的线程。界面展示的回复对象已匿名化，同一线程内累计录入2条，未确认直接父节点。",
+  "nodes": [
+    {
+      "author_hash": "daf296259ed593474951d83b48fec974462b205dd40669894fd521312b2df574",
+      "displayed_replies": null,
+      "likes": 1,
+      "published_at": "2026-02-13T18:13:00+08:00",
+      "thread_id": "1220c018a9a792b2392f8b0c530071fef882fb0822aac7a5f11b7b9447e4dbbd",
+      "id": "66862edaad10d9bb7d1afad7c2cf356f9bfe2e531938eb3bad10243bc480fbc1",
+      "type": "reply",
+      "text": "回复 @[匿名用户]:Suno生成音频的技术原理仍是扩散范式即黑箱，但是它做了一件事：Suno Studio用现成的音频分离技术（如Demucs、Spleeter）把黑箱生成的音频再拆解为人声、鼓、贝斯等轨道——我电脑上还有Ultimate Vocal Remover呢。然后让你在GarageBand的界面上调整每轨的音量、加效果器。这跟我说的不是一回事。",
+      "parent_id": null
+    }
+  ]
+}

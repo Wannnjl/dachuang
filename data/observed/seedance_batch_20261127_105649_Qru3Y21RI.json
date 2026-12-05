@@ -1,0 +1,102 @@
+{
+  "displayed": {
+    "likes": 2154,
+    "comments": 173,
+    "reposts": 2070
+  },
+  "nodes": [
+    {
+      "thread_id": null,
+      "type": "repost",
+      "published_at": "2026-02-12T16:38:00.0000000+08:00",
+      "author_hash": "0ff06e42aeac35f728ef046dd31bdfd1edef4dce7a34f74f1d68b4930deac134",
+      "likes": null,
+      "text": "这是我们当下需要进步的地方",
+      "parent_id": null,
+      "id": "bc70cb259c0a68d1ae6039c4e6805c41a628d9d7d1ddc7f88303de687b85b188",
+      "displayed_replies": null
+    },
+    {
+      "thread_id": null,
+      "type": "repost",
+      "published_at": "2026-02-12T16:38:00.0000000+08:00",
+      "author_hash": "d107ad32a6e136b12f900f06b3e2adde438c9a925fd374424aafd0b9c62ce406",
+      "likes": null,
+      "text": "AI让繁琐任务一键提速",
+      "parent_id": null,
+      "id": "065f1ef75f1f9518a99ed2f187ee791211972fac3eb594be43c24312f504e947",
+      "displayed_replies": null
+    },
+    {
+      "thread_id": null,
+      "type": "repost",
+      "published_at": "2026-02-12T16:38:00.0000000+08:00",
+      "author_hash": "ab7756894339afc9de1ed09664a8ac64e0cddae0a5fb2316ed63f80cb4208954",
+      "likes": null,
+      "text": "看完直接头皮发麻！Seedance2.0真的把视频行业的物理门槛铲平了",
+      "parent_id": null,
+      "id": "2b51ae75d1fec62f2cc5c5e40fc3168da1c1d308611d826eeaae1b7501e1551c",
+      "displayed_replies": null
+    },
+    {
+      "thread_id": null,
+      "type": "repost",
+      "published_at": "2026-02-12T16:38:00.0000000+08:00",
+      "author_hash": "7c89a4725a9f40da93d91cf61c366cb77f12b619f5423dd50ab7fa8aa76bb72e",
+      "likes": null,
+      "text": "好奇接下来的测试会有什么结果",
+      "parent_id": null,
+      "id": "f2f2896842246f4c6faaf70321c45745106646e009b6ae2703f4ffa17959e047",
+      "displayed_replies": null
+    },
+    {
+      "thread_id": null,
+      "type": "repost",
+      "published_at": "2026-02-12T16:39:00.0000000+08:00",
+      "author_hash": "c89a3313c83ff4c1e0ceb8a18c9e0e4624830b795b5a999227534374c7e12f3b",
+      "likes": null,
+      "text": "角色一致性仍是 AI 视频最大短板",
+      "parent_id": null,
+      "id": "169739d19e0299ea3d147e291a5be56d6f7b31ce3f4ed9799aca7a3975c6a173",
+      "displayed_replies": null
+    },
+    {
+      "thread_id": null,
+      "type": "repost",
+      "published_at": "2026-02-12T16:39:00.0000000+08:00",
+      "author_hash": "3276a45f67a72aee096281393d87742e3d53ba55469c50a09140ac8f0b270dbf",
+      "likes": null,
+      "text": "现在离不开ai快",
+      "parent_id": null,
+      "id": "674decfbd26fe921295fbc454b7370079497a886aa46d810a56d040a42fecac4",
+      "displayed_replies": null
+    },
+    {
+      "thread_id": null,
+      "type": "repost",
+      "published_at": "2026-02-12T16:39:00.0000000+08:00",
+      "author_hash": "49f91c0fac1c2d38ac034142a351fdf69c52ebcdb7615868d3f56e7a1568b415",
+      "likes": null,
+      "text": "可以一起期待感受一下新的版本更新",
+      "parent_id": null,
+      "id": "b841200ac31c70e9ebae6c0c66dfde829ca57fb046522feecc3ec255d3f78f04",
+      "displayed_replies": null
+    },
+    {
+      "thread_id": null,
+      "type": "repost",
+      "published_at": "2026-02-12T16:38:00.0000000+08:00",
+      "author_hash": "6df777a66c0d7f25496bbebc098108e958f4835bc7282c196f65b50c0d32c9fc",
+      "likes": null,
+      "text": "Seedance2.0太颠覆了文本能力直接成核心了",
+      "parent_id": null,
+      "id": "33408817f422886d4c0e224b58ecafb2da4716e2b8a340411161c83439f2ef48",
+      "displayed_replies": null
+    }
+  ],
+  "root_id": "Qru3Y21RI",
+  "observed_at": "2026-11-27T10:56:49.2481871+08:00",
+  "source": "https://weibo.com/1318291270/Qru3Y21RI",
+  "progress_note": "从根帖转发列表核验 16:38–16:39 的八条候选，列表存在时间交错。更早记录和首六小时其他时段仍待回查。",
+  "root_published_at": "2026-02-12T14:24:00+08:00"
+}

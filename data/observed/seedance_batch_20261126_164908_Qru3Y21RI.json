@@ -1,0 +1,91 @@
+{
+  "root_id": "Qru3Y21RI",
+  "source": "https://weibo.com/1318291270/Qru3Y21RI",
+  "root_published_at": "2026-02-12T14:24:00+08:00",
+  "observed_at": "2026-11-26T16:49:08.5676897+08:00",
+  "displayed": {
+    "likes": 2154,
+    "reposts": 2070,
+    "comments": 173
+  },
+  "nodes": [
+    {
+      "id": "99ba4dff0dd1dcfc433cc1ec31acbe21f50fdf0e7b53ef1045a1d32505582a02",
+      "type": "comment",
+      "author_hash": "39bb4d73cbce949011c2ffd9ea4303b7eeb479c44833389460a1e3c999d58b76",
+      "published_at": "2026-02-12T16:43:00.0000000+08:00",
+      "text": "AI时代文本能力才是真核心",
+      "likes": 11,
+      "displayed_replies": null,
+      "thread_id": null,
+      "parent_id": null
+    },
+    {
+      "id": "ba0b5f2d2bfafc216d988e06cd85b97e4addca38cf3eb529429d6851c3b0a223",
+      "type": "comment",
+      "author_hash": "c180e252defea08921d7a4eb808bcd0d35759c9f814c5723a55f665e95b478ef",
+      "published_at": "2026-02-12T16:43:00.0000000+08:00",
+      "text": "技术在变 但讲故事的能力永远不会过时",
+      "likes": 12,
+      "displayed_replies": null,
+      "thread_id": null,
+      "parent_id": null
+    },
+    {
+      "id": "d58ce1af7a818c10dd7146d1c957d7496f21c5ec7f1db95e6eb9b08de42bf686",
+      "type": "comment",
+      "author_hash": "4e44115e59abf4f1bb44991f07943de69f91d3ab70bf6a392ff67d637d2355cb",
+      "published_at": "2026-02-12T16:41:00.0000000+08:00",
+      "text": "2026 真的是分水岭，内容会爆炸，有灵魂的叙事才最稀缺",
+      "likes": 20,
+      "displayed_replies": null,
+      "thread_id": null,
+      "parent_id": null
+    },
+    {
+      "id": "c5642889e622d1e9dfa02574caac0ed70d25c22b4dba31c87b9092d2235ec722",
+      "type": "comment",
+      "author_hash": "ce86eec2f5841323889414f127a84a7143e6ce5699794fc157d51826f86ed889",
+      "published_at": "2026-02-12T16:43:00.0000000+08:00",
+      "text": "行业在变 但好故事永远是稀缺品",
+      "likes": 8,
+      "displayed_replies": null,
+      "thread_id": null,
+      "parent_id": null
+    },
+    {
+      "id": "93b150df5c74d1bf290301927fc7deb3c7ac7b3fb7450dd49b2dfa8561e547fe",
+      "type": "comment",
+      "author_hash": "c89a3313c83ff4c1e0ceb8a18c9e0e4624830b795b5a999227534374c7e12f3b",
+      "published_at": "2026-02-12T16:39:00.0000000+08:00",
+      "text": "角色一致性仍是 AI 视频最大短板",
+      "likes": 4,
+      "displayed_replies": null,
+      "thread_id": null,
+      "parent_id": null
+    },
+    {
+      "id": "6e421e4dd3387fc2bcb5ad30718446fd3688a729d3c90aba90a2f040c90934df",
+      "type": "comment",
+      "author_hash": "f6b181145c196e665eeb72391d4cee6fe115f2387f17cd145cd433a2a766830b",
+      "published_at": "2026-02-12T16:37:00.0000000+08:00",
+      "text": "也让我们感受到了其中的深度",
+      "likes": 4,
+      "displayed_replies": null,
+      "thread_id": null,
+      "parent_id": null
+    },
+    {
+      "id": "dfae039b1c3bfc4999a6ac69877374c93399001fbf0746b7948226756ae6a8f5",
+      "type": "comment",
+      "author_hash": "33e26c2ceb496dcc057229d382d07f8f08e6c2b15cd64453bfdc5e429715436d",
+      "published_at": "2026-02-12T16:43:00.0000000+08:00",
+      "text": "与其焦虑被替代不如提升自己的文本描述能力",
+      "likes": 2,
+      "displayed_replies": null,
+      "thread_id": null,
+      "parent_id": null
+    }
+  ],
+  "progress_note": "从热度列表标称4条回复的入口向下翻页，核对2月12日16:37至16:43的一级评论。页面顺序非时间顺序，仍待向下翻页。"
+}

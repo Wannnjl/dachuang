@@ -1,0 +1,47 @@
+{
+  "nodes": [
+    {
+      "parent_id": null,
+      "id": "12835079b279d1d6df26abdb8667027865a4465e8a1430648f9bec0a5836af9a",
+      "displayed_replies": null,
+      "author_hash": "a0667fb67f54fdbda2efcd4d62d5e376f3d70bff7730b4a011d032e74697d33c",
+      "published_at": "2026-02-12T16:44:00+08:00",
+      "thread_id": null,
+      "likes": null,
+      "type": "comment",
+      "text": "Ai发展的速度真是让人难以想象"
+    },
+    {
+      "parent_id": null,
+      "id": "a55834761b837b8716c0c925841cfb6a7c09c1a137699cdc6529130d366509c5",
+      "displayed_replies": null,
+      "author_hash": "db05850cf705f944d8e7ca799dba03c515145964030b9776ce65a10c1be6e8d6",
+      "published_at": "2026-02-12T16:44:00+08:00",
+      "thread_id": null,
+      "likes": null,
+      "type": "comment",
+      "text": "不会以后我们看的小说电视剧都是AI出来的吧"
+    },
+    {
+      "parent_id": null,
+      "id": "10966524e5f656d0bbc61433d7aa14a0964c59177949b70b926d03b0ab420266",
+      "displayed_replies": null,
+      "author_hash": "154106dfb6ab297b371e85051b68a6151c04118b730d7066d059306a2759c3d4",
+      "published_at": "2026-02-12T16:43:00+08:00",
+      "thread_id": null,
+      "likes": null,
+      "type": "comment",
+      "text": "那我也等你测试接下来的"
+    }
+  ],
+  "progress_note": "从根帖评论页核验一级评论。同作者同文若分别出现在评论和转发列表，按平台实际显示保留两种记录。",
+  "observed_at": "2026-12-01T14:32:06.6807085+08:00",
+  "source": "https://weibo.com/1318291270/Qru3Y21RI",
+  "root_published_at": "2026-02-12T14:24:00+08:00",
+  "displayed": {
+    "comments": 173,
+    "reposts": 2070,
+    "likes": 2154
+  },
+  "root_id": "Qru3Y21RI"
+}

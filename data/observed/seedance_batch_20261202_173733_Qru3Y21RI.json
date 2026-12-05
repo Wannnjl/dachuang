@@ -1,0 +1,36 @@
+{
+  "observed_at": "2026-12-02T17:37:33.5719762+08:00",
+  "progress_note": "应用内评论区恢复后核验一级评论，含实质文本的两枚表情按页面标签保留。评论列表下一页提示加载失败。",
+  "displayed": {
+    "comments": 173,
+    "reposts": 2070,
+    "likes": 2154
+  },
+  "root_id": "Qru3Y21RI",
+  "root_published_at": "2026-02-12T14:24:00+08:00",
+  "source": "https://weibo.com/1318291270/Qru3Y21RI",
+  "nodes": [
+    {
+      "text": "确实，最近在用ds写个小说，感觉不要太爽，纵横捭阖指点江山，这辈子没这么牛过[偷笑]，情节逻辑主题风格拿捏住，思想格局hold 住，必要的材料喂上，如果多给几个方案，那就做好决策，叙述方式大胆灵活一点……怎么说呢，拥有了坐骑的菩萨的幸福感[哈哈]",
+      "likes": 1,
+      "author_hash": "3c6c747bf2cf6e909cdcc997ae5d28fc16c67d2f26cb6a9eb8c40dbe4afbbf48",
+      "thread_id": null,
+      "id": "4a85490024d91664dd94a427b5f753bdc72f41c6c4e6eb40c7da9f1208e3b71c",
+      "displayed_replies": null,
+      "type": "comment",
+      "parent_id": null,
+      "published_at": "2026-02-14T11:12:00+08:00"
+    },
+    {
+      "text": "物以稀为贵，从今以后尽量回避AI作品了",
+      "likes": 2,
+      "author_hash": "aefae1fc515dd84b4bc23fe05d8d9097ef45dc56d0278d53177cc53ac27f4649",
+      "thread_id": null,
+      "id": "6ccbb7801025f08f90c99190ffb00ead73ab839976b743068f7834f6163279e3",
+      "displayed_replies": null,
+      "type": "comment",
+      "parent_id": null,
+      "published_at": "2026-02-15T05:48:00+08:00"
+    }
+  ]
+}

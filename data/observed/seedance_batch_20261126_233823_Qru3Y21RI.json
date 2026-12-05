@@ -1,0 +1,47 @@
+{
+  "root_id": "Qru3Y21RI",
+  "source": "https://weibo.com/1318291270/Qru3Y21RI",
+  "root_published_at": "2026-02-12T14:24:00+08:00",
+  "observed_at": "2026-11-26T23:38:23.8564995+08:00",
+  "displayed": {
+    "comments": 173,
+    "likes": 2154,
+    "reposts": 2070
+  },
+  "nodes": [
+    {
+      "id": "070c5bdcad0a9294da638bb0916fc07d40ed83e56725c6dba712da1958eb1410",
+      "type": "repost",
+      "author_hash": "ce50e61d9ffcc4d4ed20ca257eabe9f3fdae4a887e24656b1cf61a32e9cad74a",
+      "published_at": "2026-02-12T16:47:00+08:00",
+      "text": "这是对真正有内容天赋的创作者最大的解放",
+      "likes": null,
+      "displayed_replies": null,
+      "thread_id": null,
+      "parent_id": null
+    },
+    {
+      "id": "2642f2ffff4c0ca562ed472e5df2b00ea64c75987c21821b865f07195e8cad71",
+      "type": "repost",
+      "author_hash": "b95fb2c062c9ea51fa3e10d87d8de1169f0ebc90a17027d6c0ce35a03199684e",
+      "published_at": "2026-02-12T16:46:00+08:00",
+      "text": "AI带来创作革命 独特叙事才是创作者的出路",
+      "likes": null,
+      "displayed_replies": null,
+      "thread_id": null,
+      "parent_id": null
+    },
+    {
+      "id": "934685d2695a573648028dc2fa263572c40ad4aa0785b149538c1913899805e1",
+      "type": "repost",
+      "author_hash": "a0667fb67f54fdbda2efcd4d62d5e376f3d70bff7730b4a011d032e74697d33c",
+      "published_at": "2026-02-12T16:44:00+08:00",
+      "text": "Ai发展的速度真是让人难以想象",
+      "likes": null,
+      "displayed_replies": null,
+      "thread_id": null,
+      "parent_id": null
+    }
+  ],
+  "progress_note": "根帖转发页核验正文与时间。17:28、17:15 两条默认转发排除。断点 16:44，仍需查更早记录并回查 16:47 至 20:24。"
+}

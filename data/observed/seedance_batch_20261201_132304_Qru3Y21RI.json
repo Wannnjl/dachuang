@@ -1,0 +1,25 @@
+{
+  "progress_note": "从根帖转发列表补录2月26日00:42的本人附言。2月25日02:08仅有 Repost，按默认转发排除。故障分页与首六小时剩余时段待补。",
+  "source": "https://weibo.com/1318291270/Qru3Y21RI",
+  "observed_at": "2026-12-01T13:23:04.7706667+08:00",
+  "displayed": {
+    "comments": 173,
+    "likes": 2154,
+    "reposts": 2070
+  },
+  "root_published_at": "2026-02-12T14:24:00+08:00",
+  "root_id": "Qru3Y21RI",
+  "nodes": [
+    {
+      "thread_id": null,
+      "text": "留着，有空再仔细看看",
+      "author_hash": "59ba77f0e820c32499e499013e1c6abaedb79d38bf259c1ada962714e2a1946a",
+      "displayed_replies": null,
+      "published_at": "2026-02-26T00:42:00+08:00",
+      "type": "repost",
+      "parent_id": null,
+      "id": "b1877828866885e588de21b65cf43cce74fd1908b4b1f1f941d070e624dc10ae",
+      "likes": null
+    }
+  ]
+}

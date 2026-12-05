@@ -1,0 +1,58 @@
+{
+  "displayed": {
+    "reposts": 2070,
+    "likes": 2154,
+    "comments": 173
+  },
+  "observed_at": "2026-12-03T10:34:39.9715380+08:00",
+  "root_id": "Qru3Y21RI",
+  "progress_note": "继续核对一级评论。四条均在首六小时外，未见楼中楼展开提示。相邻纯表情排除，含义不明的纯数字暂缓。08:45 的评论按展开后正文记录。",
+  "root_published_at": "2026-02-12T14:24:00+08:00",
+  "source": "https://weibo.com/1318291270/Qru3Y21RI#comment",
+  "nodes": [
+    {
+      "author_hash": "8ae27096e22322475e13e52c7c7f09f97f304ae88bfc6c5a4473c5765e3b15b8",
+      "text": "写的非常对！软件行业已经提前一步到达这个地步了，像UI这个工种，以前要一个设计师跟一个产品经理对接然后分解成前端能直接编码的标准，现在不了，都是一步到位直接生成；原博描述的最正确的就是“B在哪里”这个能力，AI无论是画图还是做软件还是做视频，还是做ppt，它完全跳过中间的软件操作步骤，直接从代码到终端结果，而你需要的就是知道B在哪里并且能够用自然语言准确描述的能力。那些技术操作型的工种会第一批消失",
+      "type": "comment",
+      "published_at": "2026-02-15T08:45:00+08:00",
+      "displayed_replies": null,
+      "thread_id": null,
+      "likes": null,
+      "parent_id": null,
+      "id": "ddf4ee1d3847194dcfa44371da5ccbb6d1c20f124dad79449a861cace2558f77"
+    },
+    {
+      "author_hash": "dfb3ae47cc25760ac4ad2cdedd49e764153aa722aa09b1cd0d0c8b491008b3d7",
+      "text": "冲击好大，要要好好想想未来了",
+      "type": "comment",
+      "published_at": "2026-02-14T10:49:00+08:00",
+      "displayed_replies": null,
+      "thread_id": null,
+      "likes": null,
+      "parent_id": null,
+      "id": "cd2265732e1c082f6e73a8c4c2c5309ad2e996ed2ee5097bae7e26bc9cde02bc"
+    },
+    {
+      "author_hash": "fabf8fb68a117a7f823a4dd7317c6c8123f6fc0bb8ebaf8c3517ed869518c5d3",
+      "text": "哪天一部真正意义上的Ai大电影上荧幕的时候，会是所有人颠覆三观的时刻",
+      "type": "comment",
+      "published_at": "2026-02-13T08:54:00+08:00",
+      "displayed_replies": null,
+      "thread_id": null,
+      "likes": 3,
+      "parent_id": null,
+      "id": "db650e535089caea6ccfce65efc77e2c94a9dce9e7d814176229eae77f77b8b3"
+    },
+    {
+      "author_hash": "7e0fb966818efe82b59a243e33bd28e73f1cedc88abf2fbf6e733b0f33e5e0ac",
+      "text": "so，真假难分信任成本增加，被迫害妄想症精神分裂各种心理病人指数级增长，利好心理疗愈行业，你们去用视频AI精神分裂去吧，我去干疗愈去了[允悲]",
+      "type": "comment",
+      "published_at": "2026-02-13T01:04:00+08:00",
+      "displayed_replies": null,
+      "thread_id": null,
+      "likes": 1,
+      "parent_id": null,
+      "id": "6a03cac8919e6fa74b821f9083b2309cb539c8494a1aae5eb7341f36368a6995"
+    }
+  ]
+}

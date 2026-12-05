@@ -1,0 +1,124 @@
+{
+  "displayed": {
+    "reposts": 2070,
+    "likes": 2154,
+    "comments": 173
+  },
+  "observed_at": "2026-12-04T16:44:57.8166013+08:00",
+  "root_id": "Qru3Y21RI",
+  "progress_note": "Edge 时间列表由新到旧采集。纯表情和默认转发排除，含义不明的数字暂缓，666按常见赞叹语保留。提及已匿名化。",
+  "root_published_at": "2026-02-12T14:24:00+08:00",
+  "source": "https://weibo.com/1318291270/Qru3Y21RI#comment",
+  "nodes": [
+    {
+      "text": "也许以后视频证据的鉴定会越来越多哎",
+      "author_hash": "7c93685b57648aa4da28f7cd4f0d7fc5960aa88edaa643c2d13ff41290a21403",
+      "published_at": "2026-02-15T09:56:00+08:00",
+      "parent_id": null,
+      "displayed_replies": null,
+      "id": "b3cdb3e201e5afe91b3e8d4a68ecce926396640f44acc9fd84c6309d93cd9fe9",
+      "type": "comment",
+      "thread_id": null,
+      "likes": 1
+    },
+    {
+      "text": "666",
+      "author_hash": "f421ccf254d50be4616d3587727fc4aa7d63ff3ab5ce00c67050afd52e503995",
+      "published_at": "2026-02-15T09:45:00+08:00",
+      "parent_id": null,
+      "displayed_replies": null,
+      "id": "e7b04ec2fc51b2ea7b3971f985e3f99e4c82c7e3a78c7d67bdfc6313b1dfa84d",
+      "type": "comment",
+      "thread_id": null,
+      "likes": null
+    },
+    {
+      "text": "学习",
+      "author_hash": "b988e166bebbd84d0ba7443fcf3804ba4dd755753d5070fba1728353d0c4bab3",
+      "published_at": "2026-02-15T08:57:00+08:00",
+      "parent_id": null,
+      "displayed_replies": null,
+      "id": "e0d876a33568eeb6b50a31c2b7f8875d8ed04cb458f5cec9ce2558e42f4313fd",
+      "type": "comment",
+      "thread_id": null,
+      "likes": null
+    },
+    {
+      "text": "关于AI生成人物谈话这个已经在油管大量存在了。很多各行各业的顶尖知名人物都在油管有AI仿生人，有些甚至不止一个。除非你对某个人的言谈举止以及非常重要的，他的一贯的核心理念非常熟悉，否则真的很容易带偏。我有几次都差点上当，但目前与真人还是略有区别，仔细甄别再加上评论才发现是AI，可怕。",
+      "author_hash": "fe4f49796bed4fdd669b815a0cc95295cd8adb5de7801959bcea3c6649150b4a",
+      "published_at": "2026-02-15T04:08:00+08:00",
+      "parent_id": null,
+      "displayed_replies": null,
+      "id": "da8cb57460fce8d3b35a854ab4ef2cb03cc0e9ecf36d3489b082ecc798ef9d62",
+      "type": "comment",
+      "thread_id": null,
+      "likes": null
+    },
+    {
+      "text": "mark",
+      "author_hash": "06d8ed733d18ab3569c237a6d67897d5f8cb259641619a4ed64dfe1ccf475c70",
+      "published_at": "2026-02-15T02:10:00+08:00",
+      "parent_id": null,
+      "displayed_replies": null,
+      "id": "cce6ccaf8f628102c7491f3c48ccd5232b8e3ce00822b5c9d192993d315b7079",
+      "type": "comment",
+      "thread_id": null,
+      "likes": null
+    },
+    {
+      "text": "我们编剧终于熬出头了[亲亲]",
+      "author_hash": "014ada29a42f96e3c9014974fdfc22f7ba7cd29979a8235b4545924811479d0c",
+      "published_at": "2026-02-14T18:54:00+08:00",
+      "parent_id": null,
+      "displayed_replies": null,
+      "id": "a1ff2cc98443cbee2ad2d113f512c78bf5f9a9cfc26a0000366a467526d04b84",
+      "type": "comment",
+      "thread_id": null,
+      "likes": null
+    },
+    {
+      "text": "生产力的进步对人民劳动形式的改变是显著的，在未来会改变社会生产力的构成要素，改变社会经济结构",
+      "author_hash": "4e38b7a43e803199ba02b6d118484c4531ea647f846f19f7e07eb37cbeb65444",
+      "published_at": "2026-02-14T16:55:00+08:00",
+      "parent_id": null,
+      "displayed_replies": null,
+      "id": "7ef9064594a0daf5eff9243624c27a9bf28b39a5cabec4577b9b5f45bf20aa8a",
+      "type": "comment",
+      "thread_id": null,
+      "likes": null
+    },
+    {
+      "text": "很多人的文字或者说编剧输出也是依赖AI生成，某种意义上是人工智能全链条了。未来或许利好线下的舞台剧发展，比如话剧、舞剧、音乐剧等等，影视艺术真的是消亡倒计时了。",
+      "author_hash": "4e5c56def4427f23b4b5f0c4f96e709fa62fe27fcde3db75bf5d55afb644faac",
+      "published_at": "2026-02-14T11:25:00+08:00",
+      "parent_id": null,
+      "displayed_replies": null,
+      "id": "289b0f39537b6b2115326c1c51d34b909c848781f6c1b5977011f36f273b305c",
+      "type": "comment",
+      "thread_id": null,
+      "likes": null
+    },
+    {
+      "text": "@[匿名用户] 你有没有试过？",
+      "author_hash": "a7da734e854d30dcccae0416aa4e9e1b7a5d31449e8fc9ab84462566d4647892",
+      "published_at": "2026-02-14T11:16:00+08:00",
+      "parent_id": null,
+      "displayed_replies": null,
+      "id": "2e0f0e8c8299b5a782a43ae5652a7bd4c30b00472187d90ede083c656527147d",
+      "type": "comment",
+      "thread_id": null,
+      "likes": null
+    },
+    {
+      "text": "中国人还没有足够的远见，以及及格线上的人文关怀，来应付AI浪潮带来的海啸。全部沉浸在对科技的崇拜与幻想中，丝毫不考虑这将对劳动人口最多的国家之一，带来什么影响。中国的劳动者在高速发展时代当成柴火燃烧，现在更成为节省成本的“弃子”了。大家还是有点警惕心吧。",
+      "author_hash": "b881098b093ab80f77bcf603fce399e891069a987c90f59d0eea8c461f575d67",
+      "published_at": "2026-02-14T09:52:00+08:00",
+      "parent_id": null,
+      "displayed_replies": null,
+      "id": "004ed878d54c939a4e8311b3eda6d1e269b9202adfc2e50f40a249c99d0cb7cb",
+      "type": "comment",
+      "thread_id": null,
+      "likes": 3
+    }
+  ]
+}
