@@ -1,0 +1,36 @@
+{
+  "source": "https://weibo.com/1318291270/Qru3Y21RI",
+  "root_published_at": "2026-02-12T14:24:00+08:00",
+  "progress_note": "切换按时间排序后补录两条一级评论。2月15日14:13和13:20为纯表情，排除。首六小时无新增。",
+  "nodes": [
+    {
+      "author_hash": "116471b8a0129d98d7cd3e929ec074005ed52bd6f524ec934660d16ba8d8e13b",
+      "thread_id": null,
+      "displayed_replies": null,
+      "parent_id": null,
+      "likes": null,
+      "text": "日后该何去何从",
+      "id": "e2a7fd01540e397353dfabe7e988c398772ca9e5521c341d0b832e236f454dcd",
+      "type": "comment",
+      "published_at": "2026-02-15T22:37:00+08:00"
+    },
+    {
+      "author_hash": "a5a0cdde0e15dcf5bd7537930c17a6fffd148a20529d4fcc680f47e80643e880",
+      "thread_id": null,
+      "displayed_replies": null,
+      "parent_id": null,
+      "likes": null,
+      "text": "药物设计一样，科研品味决定了产品能力上限",
+      "id": "a567412c069e9c58eba9d28c2f3cf1fb5e70f73e033cde1c657ca555345f9c92",
+      "type": "comment",
+      "published_at": "2026-02-15T17:22:00+08:00"
+    }
+  ],
+  "observed_at": "2026-12-01T14:48:48.7047321+08:00",
+  "root_id": "Qru3Y21RI",
+  "displayed": {
+    "comments": 173,
+    "reposts": 2070,
+    "likes": 2154
+  }
+}

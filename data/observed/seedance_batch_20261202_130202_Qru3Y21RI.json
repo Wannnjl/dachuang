@@ -1,0 +1,25 @@
+{
+  "root_published_at": "2026-02-12T14:24:00+08:00",
+  "root_id": "Qru3Y21RI",
+  "progress_note": "后台读取根帖转发列表，保留本人附言，直接父节点未核验。2月28日18:42仅引用链，排除。",
+  "nodes": [
+    {
+      "author_hash": "0e84b818bfcaef1b53b3509b5104626d48516300f2164ef75e0cafed826778ec",
+      "text": "中国AI",
+      "id": "ec7afb86b8df010c7a3660df4fe8b1fd35d99e7070db5692ca9c172b88902369",
+      "published_at": "2026-02-27T22:44:00+08:00",
+      "likes": null,
+      "thread_id": null,
+      "displayed_replies": null,
+      "parent_id": null,
+      "type": "repost"
+    }
+  ],
+  "observed_at": "2026-12-02T13:02:02.3132235+08:00",
+  "displayed": {
+    "comments": 173,
+    "reposts": 2070,
+    "likes": 2154
+  },
+  "source": "https://weibo.com/1318291270/Qru3Y21RI"
+}

@@ -1,0 +1,69 @@
+{
+  "root_id": "Qru3Y21RI",
+  "source": "https://weibo.com/1318291270/Qru3Y21RI",
+  "root_published_at": "2026-02-12T14:24:00+08:00",
+  "observed_at": "2026-11-26T15:19:16.1826958+08:00",
+  "displayed": {
+    "comments": 173,
+    "likes": 2154,
+    "reposts": 2070
+  },
+  "nodes": [
+    {
+      "id": "a8bcb47afe222aba1abf73edcd6bb20d72d37fe7b6c5fbb2bc72a5b4165e9a5a",
+      "type": "comment",
+      "author_hash": "7d594f699857c5f4bc9d8cb65ab2916f77327c42a330f8e85ecbd980e48415a0",
+      "published_at": "2026-02-12T16:37:00.0000000+08:00",
+      "text": "AI时代编剧成核心了",
+      "likes": 31,
+      "displayed_replies": 5,
+      "thread_id": null,
+      "parent_id": null
+    },
+    {
+      "id": "4395e516e9356ec00ef8707b0a5300a04e3f4c6277c4681c75f801cf0fa36c27",
+      "type": "comment",
+      "author_hash": "ce50e61d9ffcc4d4ed20ca257eabe9f3fdae4a887e24656b1cf61a32e9cad74a",
+      "published_at": "2026-02-12T16:47:00.0000000+08:00",
+      "text": "这是对真正有内容天赋的创作者最大的解放",
+      "likes": 60,
+      "displayed_replies": null,
+      "thread_id": null,
+      "parent_id": null
+    },
+    {
+      "id": "1b3364b7133c4442f1eb8c2e6790e90f7c685e964fa086e95e729e5ace3254c3",
+      "type": "reply",
+      "author_hash": "1c096c72f080ec1cf2ad78cb7394912eb1dbf509bc02608d841808ec481d4240",
+      "published_at": "2026-02-15T11:53:00.0000000+08:00",
+      "text": "回复@匿名用户:目前还是比较平庸，平庸的意思是很难在竞争里胜出。",
+      "likes": null,
+      "displayed_replies": null,
+      "thread_id": "a8bcb47afe222aba1abf73edcd6bb20d72d37fe7b6c5fbb2bc72a5b4165e9a5a",
+      "parent_id": null
+    },
+    {
+      "id": "a86911c88216a99efdbf5dd4cbc19e48d9f7e8c40ad31fe86c1f3e6a837cb61c",
+      "type": "reply",
+      "author_hash": "c12337899cf3fbb6919d61a054356f67b6075203010d95d1b32a285d6afb14c5",
+      "published_at": "2026-02-13T13:57:00.0000000+08:00",
+      "text": "现在ai的编剧能力超过99％的人类，以后呢？",
+      "likes": null,
+      "displayed_replies": null,
+      "thread_id": "a8bcb47afe222aba1abf73edcd6bb20d72d37fe7b6c5fbb2bc72a5b4165e9a5a",
+      "parent_id": null
+    },
+    {
+      "id": "8714d30c53f130bd62907ec9b4bcc2f35a3bf8b7245c46cadb6fea4c8d1636bb",
+      "type": "reply",
+      "author_hash": "afce2d87927a6b7ceaf6dd4734f0953a7623e14c4c6c5e477d0a088bfffe0ef0",
+      "published_at": "2026-02-13T11:54:00.0000000+08:00",
+      "text": "编剧AI也可以搞啊~",
+      "likes": 9,
+      "displayed_replies": null,
+      "thread_id": "a8bcb47afe222aba1abf73edcd6bb20d72d37fe7b6c5fbb2bc72a5b4165e9a5a",
+      "parent_id": null
+    }
+  ],
+  "progress_note": "热度列表采集两条前6小时一级评论。16:37评论的回复面板标称5，可见3且显示到底。按时间排序为从晚到早，尚未翻到早期段；转发首屏未核实前6小时节点。"
+}

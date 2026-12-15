@@ -1,0 +1,25 @@
+{
+  "root_published_at": "2026-02-12T14:24:00+08:00",
+  "progress_note": "保留3月3日13:25的本人附言，引用链未用于确认父节点。2月15日07:30与3月1日19:20只有引用链而无本人附言，排除。3月2日07:38为默认转发，排除。首六小时与报错分页仍待补查。",
+  "observed_at": "2026-12-01T13:22:05.5244130+08:00",
+  "root_id": "Qru3Y21RI",
+  "displayed": {
+    "comments": 173,
+    "likes": 2154,
+    "reposts": 2070
+  },
+  "source": "https://weibo.com/1318291270/Qru3Y21RI",
+  "nodes": [
+    {
+      "text": "好文",
+      "parent_id": null,
+      "author_hash": "68d11e6f8cb8ef483ec01efdc3ed23e5f321d79e328eba774dc0d623bf3e9133",
+      "id": "1f7c03590e3f3df2f244dac54a2d66b5cdf906bdf6a497d0faa12a5716e389f6",
+      "published_at": "2026-03-03T13:25:00+08:00",
+      "displayed_replies": null,
+      "thread_id": null,
+      "likes": null,
+      "type": "repost"
+    }
+  ]
+}

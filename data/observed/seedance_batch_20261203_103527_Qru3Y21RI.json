@@ -1,0 +1,47 @@
+{
+  "displayed": {
+    "reposts": 2070,
+    "likes": 2154,
+    "comments": 173
+  },
+  "observed_at": "2026-12-03T10:35:27.3354531+08:00",
+  "root_id": "Qru3Y21RI",
+  "progress_note": "已滚动至评论列表底部，页面显示已加载全部评论。本段两条2月12日16:38评论已收录，纯表情及默认转发文字排除。新增三条一级评论均在首六小时外，本段未见楼中楼展开提示。",
+  "root_published_at": "2026-02-12T14:24:00+08:00",
+  "source": "https://weibo.com/1318291270/Qru3Y21RI#comment",
+  "nodes": [
+    {
+      "id": "1a7e46fe6a4f3828d1a531a3fd1733e855bb0e3cd9559e14dc3a878d50be8551",
+      "parent_id": null,
+      "likes": 1,
+      "type": "comment",
+      "displayed_replies": null,
+      "published_at": "2026-02-15T11:02:00+08:00",
+      "thread_id": null,
+      "text": "说的好好，ai可以帮助完成事情的1-99，0-1和99-100是人类保持竞争力的未来。",
+      "author_hash": "6e59062fb99b093da91d04c81c58a23a0361b3f5fb526e6050b3351d09334401"
+    },
+    {
+      "id": "13050c773316b87b1b4f45f0cbb0ba144b047b7f05965709a095aa6a0c4f4227",
+      "parent_id": null,
+      "likes": null,
+      "type": "comment",
+      "displayed_replies": null,
+      "published_at": "2026-02-15T08:40:00+08:00",
+      "thread_id": null,
+      "text": "在AI时代，熟练和经验已经没有价值，只有创意才能苟活。",
+      "author_hash": "f5ebd12405e8618cbca12e19c68d577467f96c4acdb7e81edf2022a3cbb1a9fd"
+    },
+    {
+      "id": "7d7ee4b8f722661fbc55d0113a23badcb5c9440da5e986f943afe5b820d19187",
+      "parent_id": null,
+      "likes": 1,
+      "type": "comment",
+      "displayed_replies": null,
+      "published_at": "2026-02-14T09:32:00+08:00",
+      "thread_id": null,
+      "text": "兄弟，从开始你没有多少流量就关注，一直坚持看好你。专注AI加应用赛道，你会大放异彩！👍",
+      "author_hash": "893cde119a82a84fa32eca81dc7c2a6117f818485f26657c1cc914b25719b2fb"
+    }
+  ]
+}

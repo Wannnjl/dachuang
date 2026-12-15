@@ -1,0 +1,69 @@
+{
+  "nodes": [
+    {
+      "text": "时代要变了",
+      "type": "comment",
+      "thread_id": null,
+      "published_at": "2026-02-13T09:24:00+08:00",
+      "displayed_replies": null,
+      "likes": null,
+      "author_hash": "9c64e50b54230c8778532b5378f143210512a232a1f12fda7f863ee0551fd964",
+      "parent_id": null,
+      "id": "9bf34be6ca30de7977f5f663030631f1f0fd3cf073818cc4bb93dff9bc826c44"
+    },
+    {
+      "text": "查AI率怎么办",
+      "type": "comment",
+      "thread_id": null,
+      "published_at": "2026-02-13T08:52:00+08:00",
+      "displayed_replies": null,
+      "likes": null,
+      "author_hash": "931835585a917c957def226460a8f57521500abfb1cfc99bd14c74aa309000f1",
+      "parent_id": null,
+      "id": "f49236e43f587a0f017ed46fbf9fe21539e5134b1cf6b08dff4b8219651ca92a"
+    },
+    {
+      "text": "也许未来的人们真的可以回到确认一些事情需要见面或者写信",
+      "type": "comment",
+      "thread_id": null,
+      "published_at": "2026-02-13T05:06:00+08:00",
+      "displayed_replies": null,
+      "likes": null,
+      "author_hash": "2e55d0179501b5b138a1f1e64e7a389ce98b8d51983ae9e589e4e6fe6eee8ff5",
+      "parent_id": null,
+      "id": "f3d02c6efd0e9b60ec857207f5bb0384b9412c9db76e98122bacc76cf2373131"
+    },
+    {
+      "text": "感觉新时代的新码农要诞生了",
+      "type": "comment",
+      "thread_id": null,
+      "published_at": "2026-02-13T04:02:00+08:00",
+      "displayed_replies": null,
+      "likes": null,
+      "author_hash": "8e97171d92278767be1f2396a9a2bf3bb5ecd1b48e93ff5a7f0fba06a2ef0425",
+      "parent_id": null,
+      "id": "6c8fd55f73e5f52b5d50b19eb9165fae0171e924cd33b0760c61654b6aa788e9"
+    },
+    {
+      "text": "哈哈，AI的编剧能力也很强，我给个故事梗概，AI的脑洞也开的很大",
+      "type": "comment",
+      "thread_id": null,
+      "published_at": "2026-02-12T23:34:00+08:00",
+      "displayed_replies": null,
+      "likes": null,
+      "author_hash": "61bdc890e520fc8518e4296fa3b5f70a678cc2cc12bdedc8a39703010fe02055",
+      "parent_id": null,
+      "id": "8fd30dce3e309301e01274884a2d9f2c4f3ab5b0947b629f751eb2c95041cbc2"
+    }
+  ],
+  "displayed": {
+    "comments": 173,
+    "reposts": 2070,
+    "likes": 2154
+  },
+  "root_id": "Qru3Y21RI",
+  "root_published_at": "2026-02-12T14:24:00+08:00",
+  "progress_note": "核验2月12日晚及次日可见一级评论。2月13日09:49仅显示默认文案“转发微博”，排除。",
+  "source": "https://weibo.com/1318291270/Qru3Y21RI",
+  "observed_at": "2026-12-01T14:40:27.6750329+08:00"
+}

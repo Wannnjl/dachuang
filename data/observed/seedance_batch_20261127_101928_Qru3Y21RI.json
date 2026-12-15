@@ -1,0 +1,25 @@
+{
+  "displayed": {
+    "reposts": 2070,
+    "comments": 173,
+    "likes": 2154
+  },
+  "observed_at": "2026-11-27T10:19:28.1868815+08:00",
+  "source": "https://weibo.com/1318291270/Qru3Y21RI",
+  "progress_note": "根帖转发列表回查核验。17:52 记录保留转发者附言，页面另带引用链，未确认直接父节点。18:42 为默认转发，排除。重新打开列表后排序有变化，仍需继续查首六小时。",
+  "root_published_at": "2026-02-12T14:24:00+08:00",
+  "nodes": [
+    {
+      "published_at": "2026-02-12T17:52:00+08:00",
+      "type": "repost",
+      "thread_id": null,
+      "likes": null,
+      "id": "fd412f19de156723b41f7b1a751c9ad2fa17e2dce415d25f8bb50cd215957ebc",
+      "author_hash": "91983c3cdc3bcf6e5f42db334220fd571cd1f0e3f6d48a8c704f3de4cee2aa3d",
+      "displayed_replies": null,
+      "parent_id": null,
+      "text": "得有创意且能准确描述呈现效果，类似导演加编剧加概念设计"
+    }
+  ],
+  "root_id": "Qru3Y21RI"
+}

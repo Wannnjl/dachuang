@@ -1,0 +1,113 @@
+{
+  "root_id": "Qru3Y21RI",
+  "source": "https://weibo.com/1318291270/Qru3Y21RI",
+  "root_published_at": "2026-02-12T14:24:00+08:00",
+  "observed_at": "2026-11-26T20:54:16.5160277+08:00",
+  "displayed": {
+    "likes": 2154,
+    "comments": 173,
+    "reposts": 2070
+  },
+  "nodes": [
+    {
+      "id": "1609f1caf5627d51c710eba7423326cec3408413313e581e5e39b7d6fa5ed178",
+      "type": "comment",
+      "author_hash": "3ee3a675327feac264c966aaef79be6effdc827073f68dcbfc89d7f02178e687",
+      "published_at": "2026-02-12T16:42:00.0000000+08:00",
+      "text": "希望可以功能做得越来越好",
+      "likes": 2,
+      "displayed_replies": null,
+      "thread_id": null,
+      "parent_id": null
+    },
+    {
+      "id": "ff07658e4b369e5e9cc50be4cce03203a04d9bd6bf9ea6bd66d7d256f9aae8cb",
+      "type": "comment",
+      "author_hash": "33a2d84356b08eeb9791511c3bd25c0dbf9a4c345c86b7df464805dd40e058db",
+      "published_at": "2026-02-12T16:38:00.0000000+08:00",
+      "text": "本来剧本就是剧组的基石",
+      "likes": 9,
+      "displayed_replies": null,
+      "thread_id": null,
+      "parent_id": null
+    },
+    {
+      "id": "945331ef7c36d487d611ccd09a9b8dddc9020d6f8cd1c8339aec0dea83be22c5",
+      "type": "comment",
+      "author_hash": "b95fb2c062c9ea51fa3e10d87d8de1169f0ebc90a17027d6c0ce35a03199684e",
+      "published_at": "2026-02-12T16:46:00.0000000+08:00",
+      "text": "AI带来创作革命 独特叙事才是创作者的出路",
+      "likes": 2,
+      "displayed_replies": null,
+      "thread_id": null,
+      "parent_id": null
+    },
+    {
+      "id": "51aaa4271d29d7dec23440ca69ac25de580bbe0f14f2488e005c002c0d4729b1",
+      "type": "comment",
+      "author_hash": "428fe41cd3fc0d67bae67680edf24472c69b86ee64c9c6b14b31166963da7c73",
+      "published_at": "2026-02-12T16:43:00.0000000+08:00",
+      "text": "文字能力直接定AI视频的天花板了",
+      "likes": 1,
+      "displayed_replies": null,
+      "thread_id": null,
+      "parent_id": null
+    },
+    {
+      "id": "fd92b9fe39344a5d05e7b35d559207bf4dbd5f6e0d3a557b9791e4720f493219",
+      "type": "comment",
+      "author_hash": "e4068fa0cb37c8ec7853838d8bdd4631d28ddd56e6f7ed62144655b20ad0c38c",
+      "published_at": "2026-02-12T16:43:00.0000000+08:00",
+      "text": "AI不再是高级滤镜 而是直接重构了整个生产流程",
+      "likes": 1,
+      "displayed_replies": null,
+      "thread_id": null,
+      "parent_id": null
+    },
+    {
+      "id": "11db11379a80c262b73059b48366fca63d9b63d13e85f1f07b6c1bdb99f1607d",
+      "type": "comment",
+      "author_hash": "afa930773d1ea3abee27e75c33ad6d8426c0dd0a60d94aee7d6ba82f7312ff61",
+      "published_at": "2026-02-12T16:42:00.0000000+08:00",
+      "text": "谢谢你的分享，学到了很多",
+      "likes": null,
+      "displayed_replies": null,
+      "thread_id": null,
+      "parent_id": null
+    },
+    {
+      "id": "04bea43c311c177206f8b359f98be23a9d9b16bc9ca11f879f843a62ce010175",
+      "type": "comment",
+      "author_hash": "98c0fb8cef7282f416e92415308724b5b5c4845c75a07200d5a8dc2bfac79f05",
+      "published_at": "2026-02-12T16:41:00.0000000+08:00",
+      "text": "我对这方面的知识还真是一窍不通",
+      "likes": null,
+      "displayed_replies": null,
+      "thread_id": null,
+      "parent_id": null
+    },
+    {
+      "id": "1a483cc5ea197b9ddad0a0f3496f1ac4676fb8754f37602fb47bc62692eeb72d",
+      "type": "comment",
+      "author_hash": "5e77467d53c488098b175b57b14b518d8a08058b0365df67869e35f4ddbf9ea3",
+      "published_at": "2026-02-12T16:40:00.0000000+08:00",
+      "text": "感觉以后视频无真章，互信成本拉满了",
+      "likes": null,
+      "displayed_replies": null,
+      "thread_id": null,
+      "parent_id": null
+    },
+    {
+      "id": "4de4c1b6d5d2608ac3e9ee41efb173fa3b2e0d52401815e002c4da102d2ed7aa",
+      "type": "comment",
+      "author_hash": "e425d9fd818447e136b35edd133dd1c21ac05ceccb3c0a82ab9b9c4b1ba87512",
+      "published_at": "2026-02-12T16:38:00.0000000+08:00",
+      "text": "AI发展的越来越好了",
+      "likes": null,
+      "displayed_replies": null,
+      "thread_id": null,
+      "parent_id": null
+    }
+  ],
+  "progress_note": "从热度列表继续翻页，新增核对2月12日16:38至16:46的早期一级评论；列表末端定位为16:38江西，未确认到底，转发待续。"
+}

@@ -1,0 +1,25 @@
+{
+  "displayed": {
+    "comments": 173,
+    "reposts": 2070,
+    "likes": 2154
+  },
+  "root_published_at": "2026-02-12T14:24:00+08:00",
+  "progress_note": "从应用内评论可见列表补查。该评论复述根帖中的文字，按页面可见正文保留，位于首六小时外。评论分页仍报错。",
+  "nodes": [
+    {
+      "displayed_replies": null,
+      "parent_id": null,
+      "id": "9e8cca4885044f69d83085c4ece7c55f5872df51b63a001a1dac93715cc86f72",
+      "published_at": "2026-02-15T10:32:00+08:00",
+      "type": "comment",
+      "author_hash": "b097739a51c22ce28b16aadb8c19b80405b9ef99b6ae4b1767168bd60ddc82d1",
+      "text": "所有的技术都在变得廉价，唯独独特的、有灵魂的叙事会变得前所未有的昂贵。AI 可以帮你从 A 点开到 B 点，但它不知道 B 点在哪里，也不知道为什么要去 B 点。",
+      "likes": 22,
+      "thread_id": null
+    }
+  ],
+  "root_id": "Qru3Y21RI",
+  "observed_at": "2026-12-03T10:00:52.1562579+08:00",
+  "source": "https://weibo.com/1318291270/Qru3Y21RI"
+}

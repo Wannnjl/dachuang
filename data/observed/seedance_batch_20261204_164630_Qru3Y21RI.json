@@ -1,0 +1,102 @@
+{
+  "displayed": {
+    "reposts": 2070,
+    "likes": 2154,
+    "comments": 173
+  },
+  "observed_at": "2026-12-04T16:46:30.1491592+08:00",
+  "root_id": "Qru3Y21RI",
+  "progress_note": "Edge 按时间继续采集，保留有实质正文的表情文本。",
+  "root_published_at": "2026-02-12T14:24:00+08:00",
+  "source": "https://weibo.com/1318291270/Qru3Y21RI#comment",
+  "nodes": [
+    {
+      "id": "59e5bf7994cd7130099e03e2f11f3e26215cc99b70fe17e5c25e170043ef9432",
+      "displayed_replies": null,
+      "likes": null,
+      "author_hash": "42f14174bf5d88f4d7808f17df300f2868ba7d2df1959eea61c0cbfb28daa2e2",
+      "published_at": "2026-02-14T03:22:00+08:00",
+      "text": "AI时代电影的演职员表还是会很长，只是会越来越多的他人的名字替换成你自己的名字。",
+      "thread_id": null,
+      "type": "comment",
+      "parent_id": null
+    },
+    {
+      "id": "a3fdac7d28db641766cdd741daac704c1bfff9370b4f04bc858af3fd852800da",
+      "displayed_replies": null,
+      "likes": null,
+      "author_hash": "7bfe21fe4aaf2d3f4d5fed0a323a4a4033dfb5f9d922f8f0ee2ce173e56f9df6",
+      "published_at": "2026-02-13T18:48:00+08:00",
+      "text": "很有道理",
+      "thread_id": null,
+      "type": "comment",
+      "parent_id": null
+    },
+    {
+      "id": "dbf0dd8267c79177ff1c9c9c7c80730ea8bfd80b87dbacf56499f00389d372e7",
+      "displayed_replies": null,
+      "likes": 2,
+      "author_hash": "9d14c1edbd9b00829d92d9c77c71f3baceb67ed4924539468ec32b5b045d7e94",
+      "published_at": "2026-02-13T08:16:00+08:00",
+      "text": "请哥哥们的费用才是最大头吧。如果AI帮忙能省下来给编剧和其它工作人员才是影视剧最大的福气。",
+      "thread_id": null,
+      "type": "comment",
+      "parent_id": null
+    },
+    {
+      "id": "dd41c95d22df634622e3afbdaa7a8b52145df24a46c1a794976854ac34b5be05",
+      "displayed_replies": null,
+      "likes": 2,
+      "author_hash": "6ae1ba276ee2e919c00fdbab909668f412748f842c6cc562ccf31159a6486ecb",
+      "published_at": "2026-02-13T07:49:00+08:00",
+      "text": "提示词这种，有没有可能，也有专门的skill，如果能提供参考积累的行业内剧本表述，普通人也能用简单的词，生成好的剧本。[doge]",
+      "thread_id": null,
+      "type": "comment",
+      "parent_id": null
+    },
+    {
+      "id": "12c6910ef5c99a820ac5f7920ccd7dc48aaba1c9c304562375e270cfd868660f",
+      "displayed_replies": null,
+      "likes": 1,
+      "author_hash": "c66ba984b52511b6fc310aff2c7528f371a6a011f5b27f23b3e7a3128016a1b2",
+      "published_at": "2026-02-12T22:38:00+08:00",
+      "text": "支持编剧以后自己做剧，不需要去伺候制片导演和平台了",
+      "thread_id": null,
+      "type": "comment",
+      "parent_id": null
+    },
+    {
+      "id": "ba8dc4ad60de89c4f2c7f3c9054d3b858265f8fe8a28758d5784909579e1727b",
+      "displayed_replies": null,
+      "likes": null,
+      "author_hash": "8db5ffd6b3c452d7fc190f386087e168f3fa235f3a7f8fdf85d1a1bb1ee42fb2",
+      "published_at": "2026-02-12T21:02:00+08:00",
+      "text": "“这其实对那些有审美、有故事但没钱组建团队的穷天才来说，是历史上最好的机会。“很同意！技术革命普惠小白、素人，抹平了银子鸿沟，就是极了不起的伟大进步了[good][鼓掌]",
+      "thread_id": null,
+      "type": "comment",
+      "parent_id": null
+    },
+    {
+      "id": "ee31d719e835cf47541598ebf88a64385c61abbc207e39a5175938d4dcd3008b",
+      "displayed_replies": null,
+      "likes": null,
+      "author_hash": "8ab9d41fe682eb2aad049fa9b49d88d353daa75e3a509c7a2c805d5b932ed43d",
+      "published_at": "2026-02-12T16:44:00+08:00",
+      "text": "Ai发展的速度真是让人难以想象",
+      "thread_id": null,
+      "type": "comment",
+      "parent_id": null
+    },
+    {
+      "id": "00865f620fedcc6e4cca01a56faa9e9f0c2f13f1b1869835010d0e270cd4f2a3",
+      "displayed_replies": null,
+      "likes": null,
+      "author_hash": "edb92957d89969ea88812ce323949ccf5c359a284e9decbc7ff0b61a429d1701",
+      "published_at": "2026-02-12T16:44:00+08:00",
+      "text": "不会以后我们看的小说电视剧都是AI出来的吧",
+      "thread_id": null,
+      "type": "comment",
+      "parent_id": null
+    }
+  ]
+}

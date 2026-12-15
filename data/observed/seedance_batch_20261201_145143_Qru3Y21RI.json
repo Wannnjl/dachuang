@@ -1,0 +1,135 @@
+{
+  "progress_note": "时间排序评论页回查16:38至16:42。评论和转发分别按页面实际显示及类型去重。",
+  "nodes": [
+    {
+      "likes": null,
+      "published_at": "2026-02-12T16:42:00+08:00",
+      "text": "AI发展的速度好快",
+      "thread_id": null,
+      "displayed_replies": null,
+      "id": "94b13d775727990fdeaff4c9f063014f5f24e10aad4062d4e01fcbbbcfd13154",
+      "author_hash": "ca7866918dc92b2f026963064c2d4e3e72cfeeff335b9b4e69d272eeee2aae29",
+      "parent_id": null,
+      "type": "comment"
+    },
+    {
+      "likes": null,
+      "published_at": "2026-02-12T16:41:00+08:00",
+      "text": "感觉AI影视时代真的来了～",
+      "thread_id": null,
+      "displayed_replies": null,
+      "id": "6f803df968be7f3b9203407611ffaee0dee994ee66e6414bfe74534647f3860b",
+      "author_hash": "8cc46ec10a4264791ec0d24705f3fd2f621c78b8da683bc41a06db1e48100832",
+      "parent_id": null,
+      "type": "comment"
+    },
+    {
+      "likes": null,
+      "published_at": "2026-02-12T16:39:00+08:00",
+      "text": "真的有被惊艳到",
+      "thread_id": null,
+      "displayed_replies": null,
+      "id": "686f4c7bf05e7bbd57692be4a132aa7436d6d0805b11fb98789b1b52bfa3dc50",
+      "author_hash": "538873a0bdee7ad5960ded29b47b170d27bf9fa900fa4412e60fd6a056fb27e8",
+      "parent_id": null,
+      "type": "comment"
+    },
+    {
+      "likes": null,
+      "published_at": "2026-02-12T16:39:00+08:00",
+      "text": "可以一起期待感受一下新的版本更新",
+      "thread_id": null,
+      "displayed_replies": null,
+      "id": "44725d20e080e864b1c6326c4468e8ffa83da21772d6149df726fb87c691c520",
+      "author_hash": "49f91c0fac1c2d38ac034142a351fdf69c52ebcdb7615868d3f56e7a1568b415",
+      "parent_id": null,
+      "type": "comment"
+    },
+    {
+      "likes": null,
+      "published_at": "2026-02-12T16:39:00+08:00",
+      "text": "Seedance重塑视频行业，文本能力成核心",
+      "thread_id": null,
+      "displayed_replies": null,
+      "id": "f3d1facfb5a24aa82b5b2f5f1f7b13d92d7bba93362adf629649acd26496304b",
+      "author_hash": "b6033846940e32b6eb8679c0e9e4544bd6d1c8f6657ea5dff5a5e990b0de2b2e",
+      "parent_id": null,
+      "type": "comment"
+    },
+    {
+      "likes": null,
+      "published_at": "2026-02-12T16:39:00+08:00",
+      "text": "现在离不开ai快",
+      "thread_id": null,
+      "displayed_replies": null,
+      "id": "08ec7c1a805985ac26236aa981581d83790f215b65c2e33d6504d8d610faabc7",
+      "author_hash": "3276a45f67a72aee096281393d87742e3d53ba55469c50a09140ac8f0b270dbf",
+      "parent_id": null,
+      "type": "comment"
+    },
+    {
+      "likes": null,
+      "published_at": "2026-02-12T16:38:00+08:00",
+      "text": "AI视频发展速度真的太惊人了",
+      "thread_id": null,
+      "displayed_replies": null,
+      "id": "0ee0a3efa0f17cfbcaea172cdb3837d4fb45e51691e08a6a3d57ffa37923cca3",
+      "author_hash": "51e946905261189687ff8897084bd1b4b490f975eb1a463e1659080e2bd3ac48",
+      "parent_id": null,
+      "type": "comment"
+    },
+    {
+      "likes": null,
+      "published_at": "2026-02-12T16:38:00+08:00",
+      "text": "专业度就是根本没有上限的",
+      "thread_id": null,
+      "displayed_replies": null,
+      "id": "c1313a298756bc9736732e32e22dbaac42259160260c3e84d61d17502cf9456b",
+      "author_hash": "fef6c16bf3b3b81189430dc89a1a59e83fe1a0250f4c7209ccc5999a0802f2a1",
+      "parent_id": null,
+      "type": "comment"
+    },
+    {
+      "likes": null,
+      "published_at": "2026-02-12T16:38:00+08:00",
+      "text": "好奇接下来的测试会有什么结果",
+      "thread_id": null,
+      "displayed_replies": null,
+      "id": "4a1efeac04d6f257711198f3779dad476465c6fc4dfe5755644704f264b3f003",
+      "author_hash": "7c89a4725a9f40da93d91cf61c366cb77f12b619f5423dd50ab7fa8aa76bb72e",
+      "parent_id": null,
+      "type": "comment"
+    },
+    {
+      "likes": null,
+      "published_at": "2026-02-12T16:38:00+08:00",
+      "text": "看完直接头皮发麻！Seedance2.0真的把视频行业的物理门槛铲平了",
+      "thread_id": null,
+      "displayed_replies": null,
+      "id": "17ab6c5e2c54b40ac339fcc30a6355700897af8f42afa87d277ab8c93a5182e3",
+      "author_hash": "ab7756894339afc9de1ed09664a8ac64e0cddae0a5fb2316ed63f80cb4208954",
+      "parent_id": null,
+      "type": "comment"
+    },
+    {
+      "likes": null,
+      "published_at": "2026-02-12T16:38:00+08:00",
+      "text": "AI以智能之力化繁为简",
+      "thread_id": null,
+      "displayed_replies": null,
+      "id": "afcf2bd3f8ecbb30f8b1cb71f76584d395903c9c585d849122fc7e3c2d5ba5e7",
+      "author_hash": "a09b458210f58982edab25d213536696182b37cb33314dbe37bb55d27c727b1c",
+      "parent_id": null,
+      "type": "comment"
+    }
+  ],
+  "source": "https://weibo.com/1318291270/Qru3Y21RI",
+  "root_id": "Qru3Y21RI",
+  "observed_at": "2026-12-01T14:51:43.1341029+08:00",
+  "displayed": {
+    "comments": 173,
+    "reposts": 2070,
+    "likes": 2154
+  },
+  "root_published_at": "2026-02-12T14:24:00+08:00"
+}

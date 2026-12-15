@@ -1,0 +1,36 @@
+{
+  "displayed": {
+    "reposts": 2070,
+    "likes": 2154,
+    "comments": 173
+  },
+  "observed_at": "2026-12-04T16:34:48.1303384+08:00",
+  "root_id": "Qru3Y21RI",
+  "progress_note": "Edge 中按可见正文核对一级评论，均在首六小时外。文字感叹词保留，纯表情和默认转发排除。",
+  "root_published_at": "2026-02-12T14:24:00+08:00",
+  "source": "https://weibo.com/1318291270/Qru3Y21RI#comment",
+  "nodes": [
+    {
+      "thread_id": null,
+      "displayed_replies": null,
+      "text": "咦",
+      "author_hash": "d15e943c803bb4524e3117958ec338be33bf7ae7affa53fc994b482eb3312e83",
+      "published_at": "2026-02-15T12:34:00+08:00",
+      "type": "comment",
+      "parent_id": null,
+      "id": "01f6b0cab17eda13ca8685be28a9f6013eba706e0abad6f007666a2f22d40866",
+      "likes": null
+    },
+    {
+      "thread_id": null,
+      "displayed_replies": null,
+      "text": "文本可不可以是ai做的？",
+      "author_hash": "44d0c6bf7a54fc83a00f6222d857e1c62a718b9a697f0ac52570293d22f0fb77",
+      "published_at": "2026-02-14T17:27:00+08:00",
+      "type": "comment",
+      "parent_id": null,
+      "id": "7501a02a6ad43854823becdb3a9bfed9ceb486af8a4067efd3f32e1618df4515",
+      "likes": null
+    }
+  ]
+}

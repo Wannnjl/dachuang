@@ -1,0 +1,47 @@
+{
+  "progress_note": "评论列表恢复。核对 2 月 13 日可见一级评论，三条均在首六小时外。23:47 条末尾省略号按页面可见内容记录。相邻条目含四条已采集评论、两条仅提及或提及加表情，以及一条默认转发文字，均未重复纳入。",
+  "root_id": "Qru3Y21RI",
+  "nodes": [
+    {
+      "author_hash": "0497889778324463619c2e74b88cbec54e6a6d0798ac4747ea32de8d06d8dd70",
+      "thread_id": null,
+      "published_at": "2026-02-13T23:47:00+08:00",
+      "parent_id": null,
+      "displayed_replies": null,
+      "type": "comment",
+      "likes": null,
+      "id": "9df87de6f059389ba50ce53690505ba053df4331cb28b9fa68a0590fd1c478c1",
+      "text": "我可以运用想象力做点什么，只要有精确的文字描述..."
+    },
+    {
+      "author_hash": "4dc9014bf6e58c239df5b9c38acc55690f11a092b289d2bc5b56b004cc3011d4",
+      "thread_id": null,
+      "published_at": "2026-02-13T11:27:00+08:00",
+      "parent_id": null,
+      "displayed_replies": null,
+      "type": "comment",
+      "likes": null,
+      "id": "545057fe6cd583567d763f550a8f1f54cf4623025e52a69a2ecac9c1c99a7153",
+      "text": "编剧要发达了。"
+    },
+    {
+      "author_hash": "aa99a1b1a6918124f8699895516a12b689f8c3d5ccd39f4e3140718a94947f5d",
+      "thread_id": null,
+      "published_at": "2026-02-13T11:21:00+08:00",
+      "parent_id": null,
+      "displayed_replies": null,
+      "type": "comment",
+      "likes": null,
+      "id": "ffbf3cb31192b5ea3ac80e80849df15c7357a2005bf0d453a4935f53f1381e0d",
+      "text": "感觉和《赛博朋克2077边缘行者》里的超梦一样了，专属定制"
+    }
+  ],
+  "source": "https://weibo.com/1318291270/Qru3Y21RI#comment",
+  "displayed": {
+    "comments": 173,
+    "reposts": 2070,
+    "likes": 2154
+  },
+  "root_published_at": "2026-02-12T14:24:00+08:00",
+  "observed_at": "2026-12-03T10:32:35.9566754+08:00"
+}

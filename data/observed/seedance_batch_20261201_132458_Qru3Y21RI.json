@@ -1,0 +1,36 @@
+{
+  "root_id": "Qru3Y21RI",
+  "displayed": {
+    "comments": 173,
+    "reposts": 2070,
+    "likes": 2154
+  },
+  "progress_note": "回查评论区，展开标称5条回复的线程，记录可核验条目。回复保留线程归属，直接父节点未知。",
+  "observed_at": "2026-12-01T13:24:58.5638539+08:00",
+  "source": "https://weibo.com/1318291270/Qru3Y21RI",
+  "root_published_at": "2026-02-12T14:24:00+08:00",
+  "nodes": [
+    {
+      "likes": 2,
+      "displayed_replies": 5,
+      "author_hash": "daf296259ed593474951d83b48fec974462b205dd40669894fd521312b2df574",
+      "parent_id": null,
+      "id": "1220c018a9a792b2392f8b0c530071fef882fb0822aac7a5f11b7b9447e4dbbd",
+      "type": "comment",
+      "text": "#it那些事儿# 文生音视频目前最大问题是不能生成可编辑音视频文件，主要是因为当前扩散模型的“黑箱式端到端生成”范式，缺乏对内容的结构化理解和可控分解能力。行业现在也确实在朝着能像传统创作软件那样“分层生成（比如图层、音轨）、分别控制”的路走，但是吧，当你把画面拆成“角色层 + 背景层 + 特效层”，跨层一致性对于模型来说还暂时无法突破。在此之前，生成短视频还真是一锤子买卖，随机抽卡。期待技术尽快突破比如世界模型 + 可微分渲染。短则一两年，长则三五年。",
+      "published_at": "2026-02-13T12:06:00+08:00",
+      "thread_id": null
+    },
+    {
+      "likes": 3,
+      "displayed_replies": null,
+      "author_hash": "475a2ef78ec1b3855b04fda28ad1c4960198f44fa3a2c0181f2d5423e81cb419",
+      "parent_id": null,
+      "id": "604611e11907953fc7609b895dfd7838ea9fde3dfbb904df3531e3f93faa9fb3",
+      "type": "reply",
+      "text": "suno生成的音乐，你直买VIP可以打开midi轨啊，想怎么改就怎么改。",
+      "published_at": "2026-02-13T18:03:00+08:00",
+      "thread_id": "1220c018a9a792b2392f8b0c530071fef882fb0822aac7a5f11b7b9447e4dbbd"
+    }
+  ]
+}

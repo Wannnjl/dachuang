@@ -1,0 +1,25 @@
+{
+  "displayed": {
+    "reposts": 2070,
+    "likes": 2154,
+    "comments": 173
+  },
+  "observed_at": "2026-12-04T16:19:10.3360872+08:00",
+  "root_id": "Qru3Y21RI",
+  "progress_note": "用户刷新后在原评论页面补查一条一级评论，位于首六小时外。默认转发文字排除，纯数字含义未确认暂缓。",
+  "root_published_at": "2026-02-12T14:24:00+08:00",
+  "source": "https://weibo.com/1318291270/Qru3Y21RI#comment",
+  "nodes": [
+    {
+      "author_hash": "666f84f9608f00923a1e5d1f266ce0ca3f352960888616b6c77656fa363d7ec9",
+      "parent_id": null,
+      "published_at": "2026-02-14T17:15:00+08:00",
+      "likes": null,
+      "id": "cfbeb95a0020c7073f388e3f779382aa5ca1e4a855cc2f96b8eceef60a9ebe58",
+      "type": "comment",
+      "text": "是的 感觉以后影视行业唯一的门槛就是内容质量 演员灯光音效台词什么 跟画面有关的AI都可以完成",
+      "thread_id": null,
+      "displayed_replies": null
+    }
+  ]
+}

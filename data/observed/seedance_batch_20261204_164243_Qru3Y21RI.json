@@ -1,0 +1,25 @@
+{
+  "displayed": {
+    "reposts": 2070,
+    "likes": 2154,
+    "comments": 173
+  },
+  "observed_at": "2026-12-04T16:42:43.2825084+08:00",
+  "root_id": "Qru3Y21RI",
+  "progress_note": "Edge 按时间由新到旧接续。保留有文字的简短评论，排除相邻纯表情，含义不明的纯数字暂缓。同一分钟另有纯表情。",
+  "root_published_at": "2026-02-12T14:24:00+08:00",
+  "source": "https://weibo.com/1318291270/Qru3Y21RI#comment",
+  "nodes": [
+    {
+      "displayed_replies": null,
+      "thread_id": null,
+      "id": "db3bb893c490ffab66137f05308597a22b4ff339a60ed333a29ed9d8491d9b3c",
+      "text": "棒",
+      "parent_id": null,
+      "type": "comment",
+      "likes": null,
+      "published_at": "2026-02-15T10:21:00+08:00",
+      "author_hash": "4bfa5d7f4b47b019d3a832271caa4386d8c8f5897b08b1a8a94707a28e52a703"
+    }
+  ]
+}

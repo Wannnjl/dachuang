@@ -1,0 +1,25 @@
+{
+  "displayed": {
+    "reposts": 2070,
+    "likes": 2154,
+    "comments": 173
+  },
+  "observed_at": "2026-12-04T16:11:29.3420268+08:00",
+  "root_id": "Qru3Y21RI",
+  "progress_note": "按时间排序列表恢复，在列表底部补采一条首六小时内的一级评论。",
+  "root_published_at": "2026-02-12T14:24:00+08:00",
+  "source": "https://weibo.com/1318291270/Qru3Y21RI#comment",
+  "nodes": [
+    {
+      "text": "谢谢您的普及！大有收获！",
+      "type": "comment",
+      "published_at": "2026-02-12T14:38:00+08:00",
+      "displayed_replies": null,
+      "id": "0cf81187db7e9c90aeba0f54a006e3c3b6634b88203cd430b9d7d40ce35b9180",
+      "likes": 2,
+      "author_hash": "b411c87bdf07574e12192fcfb44c9fcc121a3e8af520dc636100f7a8f676e238",
+      "thread_id": null,
+      "parent_id": null
+    }
+  ]
+}

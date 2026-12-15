@@ -1,0 +1,36 @@
+{
+  "displayed": {
+    "likes": 2154,
+    "comments": 173,
+    "reposts": 2070
+  },
+  "nodes": [
+    {
+      "parent_id": null,
+      "displayed_replies": null,
+      "likes": null,
+      "published_at": "2026-02-12T16:38:00+08:00",
+      "text": "从Deepseek到Seedance，中国AI领跑",
+      "type": "comment",
+      "id": "cbb9b55466691e8d39e8855d350f2004a6b4465e478339a4b54d0baaed3c5a3c",
+      "author_hash": "a3476573559532b3f5a4cdbfac504e0b4ee649e230dcdd185857d1db309faa60",
+      "thread_id": null
+    },
+    {
+      "parent_id": null,
+      "displayed_replies": null,
+      "likes": null,
+      "published_at": "2026-02-12T16:38:00+08:00",
+      "text": "ai是一把双刃剑",
+      "type": "comment",
+      "id": "9778c135ef714e90ddc4e5d17641b032059faed6c84c4f75b02da7eb03772e43",
+      "author_hash": "99f8e471ef63a948c6fc935f55e6afb0e4d563feba53365e452dc3a354e7f21b",
+      "thread_id": null
+    }
+  ],
+  "source": "https://weibo.com/1318291270/Qru3Y21RI",
+  "progress_note": "转发分页报错后改按时间复查评论。",
+  "observed_at": "2026-12-01T13:16:22.1549599+08:00",
+  "root_published_at": "2026-02-12T14:24:00+08:00",
+  "root_id": "Qru3Y21RI"
+}

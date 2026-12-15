@@ -1,0 +1,58 @@
+{
+  "root_id": "Qru3Y21RI",
+  "displayed": {
+    "reposts": 2070,
+    "likes": 2154,
+    "comments": 173
+  },
+  "observed_at": "2026-11-27T12:06:31.0141208+08:00",
+  "nodes": [
+    {
+      "likes": null,
+      "id": "e9fc361567a4b53feb953667c1ab8c335e12276996fa30492513805fb94441f8",
+      "parent_id": null,
+      "thread_id": null,
+      "displayed_replies": null,
+      "type": "repost",
+      "text": "文字能力直接定AI视频的天花板了",
+      "author_hash": "428fe41cd3fc0d67bae67680edf24472c69b86ee64c9c6b14b31166963da7c73",
+      "published_at": "2026-02-12T16:43:00+08:00"
+    },
+    {
+      "likes": null,
+      "id": "0f427a7260b3b86851799ab8ac65a279dac9a727b28fe23f1a276cea04c1acb9",
+      "parent_id": null,
+      "thread_id": null,
+      "displayed_replies": null,
+      "type": "repost",
+      "text": "技术在变 但讲故事的能力永远不会过时",
+      "author_hash": "c180e252defea08921d7a4eb808bcd0d35759c9f814c5723a55f665e95b478ef",
+      "published_at": "2026-02-12T16:43:00+08:00"
+    },
+    {
+      "likes": null,
+      "id": "9c3105f95f42e4c7caf9bbf95ec0b755a12cb2f9bde24aa4a783784c2b9fc4f4",
+      "parent_id": null,
+      "thread_id": null,
+      "displayed_replies": null,
+      "type": "repost",
+      "text": "那我也等你测试接下来的",
+      "author_hash": "154106dfb6ab297b371e85051b68a6151c04118b730d7066d059306a2759c3d4",
+      "published_at": "2026-02-12T16:43:00+08:00"
+    },
+    {
+      "likes": null,
+      "id": "3c58762018193fe57a1557eeba14784db115d0e960b9b5335a2285bc3204b0ba",
+      "parent_id": null,
+      "thread_id": null,
+      "displayed_replies": null,
+      "type": "repost",
+      "text": "行业在变 但好故事永远是稀缺品",
+      "author_hash": "ce86eec2f5841323889414f127a84a7143e6ce5699794fc157d51826f86ed889",
+      "published_at": "2026-02-12T16:43:00+08:00"
+    }
+  ],
+  "progress_note": "回查根帖转发列表，补录16:43转发。19:50和20:00两条为默认转发，排除。仍需核对16:38以前及窗口内其他候选。",
+  "root_published_at": "2026-02-12T14:24:00+08:00",
+  "source": "https://weibo.com/1318291270/Qru3Y21RI"
+}

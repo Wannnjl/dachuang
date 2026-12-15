@@ -1,0 +1,47 @@
+{
+  "source": "https://weibo.com/1318291270/Qru3Y21RI",
+  "progress_note": "补录2月22日可见转发。分页末尾显示2月21日21:59，尚未到首六小时。",
+  "observed_at": "2026-12-01T16:28:03.4087225+08:00",
+  "root_published_at": "2026-02-12T14:24:00+08:00",
+  "nodes": [
+    {
+      "text": "真觉得是好事，这下大家终于可以把模板化的流水线的作品价值越打越低，而创作表达的门槛也在放低。以后能看到越来越多更具有个性的东西，抵达以原本科技水平无法摸到的新世界。原有的疲态已经被牵动上利益强行打破了。虽然对于基层技术人员是很悲剧就是了。",
+      "type": "repost",
+      "id": "36f8cae6bce6b65d662919440f42a43434dfa62c18c33680903781fef40a94e0",
+      "author_hash": "424042173768ff17de44d84cd7b1ad7e064abb3f07dc2f90864ba756c8f7ce97",
+      "parent_id": null,
+      "published_at": "2026-02-22T18:31:00+08:00",
+      "thread_id": null,
+      "likes": 3,
+      "displayed_replies": null
+    },
+    {
+      "text": "好可悲",
+      "type": "repost",
+      "id": "3fea40da00cda10a001ffd114c46994216cf3a72f4a5e6b49f49e8d7f8ab7b45",
+      "author_hash": "8623979fba340cd2b555b9d1c0f9ca815f1e4c38e3ea2cdb2a7d3bfb64103388",
+      "parent_id": null,
+      "published_at": "2026-02-22T16:49:00+08:00",
+      "thread_id": null,
+      "likes": 2,
+      "displayed_replies": null
+    },
+    {
+      "text": "真实的消亡，正是我这几天最真实的想法，还有担心和一点焦虑",
+      "type": "repost",
+      "id": "381d13a4640a7d717d1e02bd775c995a7380af8b1b858844f35c80562f7995e4",
+      "author_hash": "6483c0229b2772b87dde6a527a9f5288cf07d3f0c6ebb1fe68d907f74de12f8e",
+      "parent_id": null,
+      "published_at": "2026-02-22T11:53:00+08:00",
+      "thread_id": null,
+      "likes": null,
+      "displayed_replies": null
+    }
+  ],
+  "displayed": {
+    "comments": 173,
+    "reposts": 2070,
+    "likes": 2154
+  },
+  "root_id": "Qru3Y21RI"
+}

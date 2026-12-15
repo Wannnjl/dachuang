@@ -1,0 +1,25 @@
+{
+  "observed_at": "2026-12-01T13:28:12.3897903+08:00",
+  "nodes": [
+    {
+      "id": "525d5c090200b1eb69febc7c645f8a61198416a7ef965a58d71744dba091ab75",
+      "parent_id": null,
+      "displayed_replies": null,
+      "type": "reply",
+      "thread_id": "a8bcb47afe222aba1abf73edcd6bb20d72d37fe7b6c5fbb2bc72a5b4165e9a5a",
+      "published_at": "2026-02-15T11:53:00+08:00",
+      "author_hash": "1c096c72f080ec1cf2ad78cb7394912eb1dbf509bc02608d841808ec481d4240",
+      "text": "回复 @[匿名用户]:目前还是比较平庸，平庸的意思是很难在竞争里胜出。",
+      "likes": null
+    }
+  ],
+  "displayed": {
+    "comments": 173,
+    "reposts": 2070,
+    "likes": 2154
+  },
+  "root_published_at": "2026-02-12T14:24:00+08:00",
+  "progress_note": "展开16:37一级评论的回复面板，标称5条，实际显示3条且提示没有更多内容。此线程与2月13日12:06的一级评论是两个线程。回复对象匿名化，直接父节点留空。",
+  "source": "https://weibo.com/1318291270/Qru3Y21RI",
+  "root_id": "Qru3Y21RI"
+}

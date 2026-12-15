@@ -1,0 +1,25 @@
+{
+  "source": "https://weibo.com/1318291270/Qru3Y21RI",
+  "observed_at": "2026-12-01T14:55:54.4639882+08:00",
+  "displayed": {
+    "comments": 173,
+    "reposts": 2070,
+    "likes": 2154
+  },
+  "nodes": [
+    {
+      "displayed_replies": null,
+      "text": "惊悚感背后是AI的颠覆力量",
+      "id": "403b74b945aada8f9aac0873173cc4d3b6bbd6e17184218342171cfe9564f71d",
+      "likes": null,
+      "published_at": "2026-02-12T16:41:00+08:00",
+      "thread_id": null,
+      "type": "comment",
+      "author_hash": "5f3919f23419b8dec5aaa4216f480ada67b8bc7a74dfb0596c8d15c25e6c089a",
+      "parent_id": null
+    }
+  ],
+  "root_published_at": "2026-02-12T14:24:00+08:00",
+  "root_id": "Qru3Y21RI",
+  "progress_note": "回查时间排序列表正文格式不同的早期一级评论。"
+}
